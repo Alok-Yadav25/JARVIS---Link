@@ -51,7 +51,7 @@ pytz==2026.6
 PyYAML==6.0.4
 qrcode==8.2
 regex==2026.11.25
-rich==14.3.4
+rich==15.0.0
 ruff==0.17.6
 Send2Trash==2.2.0
 setuptools==84.2.1
