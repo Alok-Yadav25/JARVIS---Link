@@ -1,4 +1,5 @@
 import json
+import os
 
 import pytest
 from jarvis.cloud_connection import remove_connection, save_connection, saved_connection, validate_connection
@@ -17,7 +18,9 @@ def test_laptop_cloud_endpoint_is_pinned_to_native_config(tmp_path, monkeypatch)
     save_connection(cfg, endpoint, token, "ph_test")
     assert saved_connection(cfg)["token"] == token
     file = tmp_path / "cloud-ai.json"
-    assert file.stat().st_mode & 0o777 == 0o600
+    # Windows uses ACLs rather than POSIX permission bits.
+    if os.name != "nt":
+        assert file.stat().st_mode & 0o777 == 0o600
     assert "gsk_" not in file.read_text()
     remove_connection("ph_different")
     assert file.exists()

@@ -1,4 +1,5 @@
 import json
+import os
 from unittest.mock import patch
 
 import pytest
@@ -32,7 +33,9 @@ def test_website_profile_import_asks_no_api_key_and_preserves_existing_settings(
     assert saved.site_url == "https://jarvis.example"
     assert saved.phone_relay_url == "wss://jarvis.example/ws"
     assert saved.name == cfg.name and saved.daily_budget == 37
-    assert (home / "config.yaml").stat().st_mode & 0o777 == 0o600
+    # Windows uses ACLs rather than POSIX permission bits.
+    if os.name != "nt":
+        assert (home / "config.yaml").stat().st_mode & 0o777 == 0o600
     assert not (home / ".env").exists()
     start.assert_called_once_with(pairing=True, show_qr=True)
 
