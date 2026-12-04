@@ -1,5 +1,7 @@
 # Validation screenshots
 
+This directory retains images used by the project documentation. Unlinked mobile, navigation, landing, history and Help captures are written to Playwright's ignored `test-results/` output instead. They remain available as CI artifacts without being committed to the source repository. Obsolete intermediate design captures have been removed.
+
 `cloud-desktop.png` and `cloud-phone.png` show cloud onboarding in the orange/black theme. Browser tests use a disposable local account database and mocked Groq transport; screenshots are not evidence of live Groq calls or deployed accounts.
 
 History and chat examples in validation screenshots use explicit test fixtures. Pairing is exercised with a disposable real loopback laptop agent. Reference-preview images reconstruct the supplied video and contain illustrative conversations, not executed tasks.

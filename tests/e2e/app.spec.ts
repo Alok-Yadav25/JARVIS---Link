@@ -122,7 +122,7 @@ test("real QR scan pairing, encrypted command, approval denied, panic and revoca
 
 test("mobile layout, settings, and offline commands stay honest", async ({
   page,
-}) => {
+}, testInfo) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/?app=1");
   await expect(
@@ -133,7 +133,7 @@ test("mobile layout, settings, and offline commands stay honest", async ({
   );
   expect(overflow).toBeFalsy();
   await expect(page.locator("main>div")).toHaveCSS("opacity", "1");
-  await page.screenshot({ path: "docs/screenshots/mobile-home.png" });
+  await page.screenshot({ path: testInfo.outputPath("mobile-home.png") });
   await page
     .getByRole("button", { name: "Summarize a document", exact: true })
     .click();
@@ -155,10 +155,10 @@ test("mobile layout, settings, and offline commands stay honest", async ({
     .catch(() => {});
   await expect(page.locator("main>div")).toHaveCSS("opacity", "1");
   await page.evaluate(() => scrollTo(0, 0));
-  await page.screenshot({ path: "docs/screenshots/mobile-settings.png" });
+  await page.screenshot({ path: testInfo.outputPath("mobile-settings.png") });
 });
 
-test("desktop screenshot and navigation", async ({ page }) => {
+test("desktop screenshot and navigation", async ({ page }, testInfo) => {
   await page.setViewportSize({ width: 1440, height: 1100 });
   await page.goto("/?app=1");
   await navigate(page, "Settings");
@@ -178,7 +178,7 @@ test("desktop screenshot and navigation", async ({ page }) => {
   await expect(page.locator("main>div")).toHaveCSS("opacity", "1");
   await page.evaluate(() => scrollTo(0, 0));
   await page.screenshot({
-    path: "docs/screenshots/mission-control.png",
+    path: testInfo.outputPath("mission-control.png"),
     fullPage: true,
   });
   await navigate(page, "History");

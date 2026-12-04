@@ -9,7 +9,7 @@ for (const theme of ["dark", "light"]) {
   ]) {
     test(`deployed use guide in ${theme} theme on ${viewport.name}`, async ({
       page,
-    }) => {
+    }, testInfo) => {
       await page.setViewportSize(viewport);
       await page.emulateMedia({ reducedMotion: "reduce" });
       await page.goto("/?app=1&page=help");
@@ -57,7 +57,7 @@ for (const theme of ["dark", "light"]) {
           .getByRole("heading", { name: "How to use JARVIS Link", exact: true })
           .click();
         await page.screenshot({
-          path: `docs/screenshots/help-${viewport.name}.png`,
+          path: testInfo.outputPath(`help-${viewport.name}.png`),
         });
       }
     });

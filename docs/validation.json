@@ -90,10 +90,7 @@
     "recording_duration_seconds": 13.04,
     "pixel_identical_verified": false,
     "short_phone": {
-      "viewport": [
-        320,
-        568
-      ],
+      "viewport": [320, 568],
       "overflow": false,
       "home_cards_and_composer_overlap": false,
       "voice_text_and_controls_overlap": false
@@ -103,38 +100,14 @@
   },
   "responsive": {
     "viewport_sizes": [
-      [
-        320,
-        568
-      ],
-      [
-        390,
-        844
-      ],
-      [
-        568,
-        320
-      ],
-      [
-        844,
-        390
-      ],
-      [
-        768,
-        1024
-      ],
-      [
-        1024,
-        600
-      ],
-      [
-        1366,
-        768
-      ],
-      [
-        1920,
-        1080
-      ]
+      [320, 568],
+      [390, 844],
+      [568, 320],
+      [844, 390],
+      [768, 1024],
+      [1024, 600],
+      [1366, 768],
+      [1920, 1080]
     ],
     "live_layout": "Centered single-column assistant: navigation shortcuts, heading, composer and suggestions; cloud chat constrained to a centered reading width.",
     "reference_preview": "original measured phone composition preserved",
@@ -199,10 +172,7 @@
     "generated_image_decode_and_browser_pairing": "passed",
     "code_lifetime_seconds": 120,
     "bilateral_approval": "required",
-    "config_fields": [
-      "site_url",
-      "phone_relay_url"
-    ],
+    "config_fields": ["site_url", "phone_relay_url"],
     "guide": "docs/PAIRING.md",
     "easy_setup": [
       "automatic relay connection for manual code",
@@ -314,10 +284,7 @@
     "session_verification": "POST auth followed by GET account to verify HttpOnly cookie",
     "origin_policy": "exact deployed origin; localhost/127.0.0.1 aliases only at same development scheme/port",
     "preview_smoke_test": {
-      "addresses": [
-        "127.0.0.1:5173",
-        "localhost:5173"
-      ],
+      "addresses": ["127.0.0.1:5173", "localhost:5173"],
       "signup_cookie_logout_login": "passed against actual running preview",
       "temporary_accounts": "deleted after verification",
       "existing_accounts": "preserved"
@@ -328,11 +295,7 @@
   "attribution": {
     "text": "Made by Alok Yadav",
     "url": "https://github.com/Alok-Yadav25",
-    "locations": [
-      "landing footer",
-      "home footer",
-      "utility page footer"
-    ],
+    "locations": ["landing footer", "home footer", "utility page footer"],
     "icon": "GitHub SVG from lucide-react",
     "screenshots": [
       "docs/screenshots/account-review-desktop.png",
@@ -347,6 +310,19 @@
     "python_result": "116 passing tests from the previous full backend run; unchanged in this frontend follow-up",
     "service_worker_cache": "jarvis-shell-v12",
     "physical_devices_and_live_groq_verified": false,
+    "deployment": "not performed"
+  },
+  "source_cleanup": {
+    "date": "2026-12-04",
+    "unused_images_removed": 12,
+    "asset_bytes_removed": 7228296,
+    "affected_browser_tests_passed": 19,
+    "production_build": "passed",
+    "typescript": "passed",
+    "relative_markdown_links": "passed",
+    "test_captures": "unlinked screenshots use ignored Playwright output paths",
+    "backend_changed": false,
+    "private_account_data": "unchanged",
     "deployment": "not performed"
   }
 }

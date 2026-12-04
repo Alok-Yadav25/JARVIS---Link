@@ -5,7 +5,7 @@ for (const size of [
   { name: "desktop", width: 1440, height: 1000 },
   { name: "phone", width: 390, height: 844 },
 ]) {
-  test(`dynamic landing on ${size.name}`, async ({ page }) => {
+  test(`dynamic landing on ${size.name}`, async ({ page }, testInfo) => {
     await page.setViewportSize(size);
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/");
@@ -22,7 +22,7 @@ for (const size of [
     ).toBe(false);
     await expect(page.locator(".hero-core video")).toBeVisible();
     await page.screenshot({
-      path: `docs/screenshots/landing-${size.name}.png`,
+      path: testInfo.outputPath(`landing-${size.name}.png`),
       fullPage: true,
     });
     await page.getByRole("button", { name: "Research", exact: true }).click();
@@ -61,7 +61,7 @@ for (const size of [
 
 test("landing history navigation, real filters and export", async ({
   page,
-}) => {
+}, testInfo) => {
   await page.goto("/");
   await page
     .getByRole("button", { name: "View your history", exact: true })
@@ -116,7 +116,7 @@ test("landing history navigation, real filters and export", async ({
   });
   await page.getByRole("heading", { name: "History", exact: true }).click();
   await page.screenshot({
-    path: "docs/screenshots/history-page.png",
+    path: testInfo.outputPath("history-page.png"),
     fullPage: true,
   });
   await page.getByRole("button", { name: "Laptop audit", exact: true }).click();

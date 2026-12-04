@@ -122,5 +122,145 @@
     "apps/relay/__pycache__",
     "apps/relay/app/__pycache__"
   ],
-  "removed_temporary_inspection_dependency": "av (PyAV; video inspection only)"
+  "removed_temporary_inspection_dependency": "av (PyAV; video inspection only)",
+  "cleanup_passes": [
+    {
+      "date": "2026-12-04",
+      "removed_assets": [
+        {
+          "path": "docs/design-reference/chat.png",
+          "bytes": 221378,
+          "reason": "obsolete unreferenced design capture"
+        },
+        {
+          "path": "docs/design-reference/home.png",
+          "bytes": 296512,
+          "reason": "obsolete unreferenced design capture"
+        },
+        {
+          "path": "docs/design-reference/voice.png",
+          "bytes": 356543,
+          "reason": "obsolete unreferenced design capture"
+        },
+        {
+          "path": "docs/screenshots/redesign-small-phone.png",
+          "bytes": 186805,
+          "reason": "obsolete unreferenced design capture"
+        },
+        {
+          "path": "docs/screenshots/mobile-home.png",
+          "bytes": 395867,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/mobile-settings.png",
+          "bytes": 85573,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/mission-control.png",
+          "bytes": 1788010,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/help-desktop.png",
+          "bytes": 451279,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/help-phone.png",
+          "bytes": 202393,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/history-page.png",
+          "bytes": 230414,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/landing-desktop.png",
+          "bytes": 1995283,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        },
+        {
+          "path": "docs/screenshots/landing-phone.png",
+          "bytes": 1018239,
+          "reason": "unlinked generated screenshot; future captures go to ignored Playwright output"
+        }
+      ],
+      "asset_bytes_removed": 7228296,
+      "screenshot_output": "Unused test captures now use testInfo.outputPath under ignored test-results; documentation images and runtime assets retained.",
+      "removed_generated_paths": [
+        {
+          "path": ".pytest_cache",
+          "bytes": 10880
+        },
+        {
+          "path": ".ruff_cache",
+          "bytes": 4086
+        },
+        {
+          "path": "test-results",
+          "bytes": 6443326
+        },
+        {
+          "path": ".DS_Store",
+          "bytes": 10244
+        },
+        {
+          "path": "tests/unit/__pycache__",
+          "bytes": 137457
+        },
+        {
+          "path": "tests/security/__pycache__",
+          "bytes": 156333
+        },
+        {
+          "path": "tests/integration/__pycache__",
+          "bytes": 17632
+        },
+        {
+          "path": "agent/jarvis/__pycache__",
+          "bytes": 154637
+        },
+        {
+          "path": "agent/jarvis/tools/__pycache__",
+          "bytes": 55799
+        },
+        {
+          "path": "docs/.DS_Store",
+          "bytes": 6148
+        },
+        {
+          "path": "apps/__pycache__",
+          "bytes": 160
+        },
+        {
+          "path": "apps/phone/tsconfig.tsbuildinfo",
+          "bytes": 859
+        },
+        {
+          "path": "apps/relay/__pycache__",
+          "bytes": 166
+        },
+        {
+          "path": "apps/relay/app/__pycache__",
+          "bytes": 64480
+        },
+        {
+          "path": "apps/phone/dist",
+          "bytes": 1320594
+        }
+      ],
+      "generated_bytes_removed": 8382801,
+      "checks": {
+        "production_build": "passed",
+        "typescript": "passed",
+        "affected_browser_tests_passed": 19,
+        "markdown_links": "passed",
+        "runtime_assets": "all retained",
+        "private_account_data": "unchanged"
+      }
+    }
+  ]
 }
