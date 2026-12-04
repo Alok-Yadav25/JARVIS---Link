@@ -1,5 +1,4 @@
-![Uploading Screenshot 2026-12-04 at 9.59.14 PM.png…]()
-<img width="443" height="806" alt="Screenshot 2026-12-04 at 9 58 47 PM" src="https://github.com/user-attachments/assets/d5be6c3e-25f1-4fbf-91ea-b314db29b162" />
+
 # JARVIS Link
 
 **Your voice. Your laptop. Your rules.**
@@ -8,7 +7,9 @@ A responsive voice-and-text assistant that connects a phone or browser to a lapt
 
 Made by **[Alok Yadav](https://github.com/Alok-Yadav25)** · [Repository](https://github.com/Alok-Yadav25/JARVIS---Link) · [MIT license](LICENSE)
 
-![JARVIS Link landing page](docs/screenshots/landing-hero.png)
+![JARVIS Link landing page](docs/screenshots/landing-hero.png)<img width="443" height="806" alt="Screenshot 2026-12-04 at 9 58 47 PM" src="https://github.com/user-attachments/assets/bf5b3e26-3f97-4353-9212-35ebe0a47bce" />
+<img width="1386" height="821" alt="Screenshot 2026-12-04 at 9 59 14 PM" src="https://github.com/user-attachments/assets/9573b91e-eb86-4031-a309-3513e972855d" />
+
 
 > **Project status:** version 0.1.1; local implementation with automated checks. This repository has not been deployed. A running local agent is required for laptop access. Cloud accounts and AI require the backend; a static frontend alone cannot provide them.
 
