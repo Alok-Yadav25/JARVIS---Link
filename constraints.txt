@@ -50,7 +50,7 @@ python-dotenv==1.2.4
 pytz==2026.6
 PyYAML==6.0.4
 qrcode==8.2
-regex==2026.11.25
+regex==2026.11.30
 rich==14.3.4
 ruff==0.17.6
 Send2Trash==2.2.0
