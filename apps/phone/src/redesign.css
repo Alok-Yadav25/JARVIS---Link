@@ -1,0 +1,1887 @@
+/* Measured against the supplied 1800 × 1350 reference video. */
+:root {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --cyan: #ff8a22;
+  --green: #66d6a0;
+  --bg: #080504;
+  --surface: #110b08;
+  --surface2: #21120c;
+  --border: #3d251a;
+  --muted: #b99a88;
+  --text: #f8f1e9;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --cyan: #a83900;
+  --green: #14704b;
+  --bg: #f8eee6;
+  --surface: #fff8f2;
+  --surface2: #f3dfce;
+  --border: #d7b69c;
+  --muted: #75513b;
+  --text: #2b170b;
+}
+body {
+  background: #000;
+}
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+.aira-app {
+  display: block;
+  min-height: 100svh;
+  overflow: hidden;
+  position: relative;
+  color: #f7f5f0;
+  background: linear-gradient(
+    180deg,
+    #000 0%,
+    #000 34%,
+    #0d0100 57%,
+    #390400 77%,
+    #d61d00 100%
+  );
+}
+.live-stage {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 480px;
+  overflow: hidden;
+}
+.live-canvas {
+  position: absolute;
+  width: 402px;
+  height: 856px;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+}
+.phone-frame {
+  width: 402px;
+  height: 856px;
+  padding: 6px;
+  border-radius: 62px;
+  background: #17120f;
+  box-shadow:
+    0 2px 1px #000,
+    0 25px 100px #0004;
+}
+.phone-display {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  overflow: hidden;
+  border-radius: 56px;
+  isolation: isolate;
+  color: #f7f4ef;
+  background: #fa7b00;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+.phone-wallpaper,
+.phone-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.phone-wallpaper {
+  background: linear-gradient(
+    180deg,
+    #db7100 0%,
+    #d56500 24%,
+    #ce4400 38%,
+    #a51c00 55%,
+    #661400 78%,
+    #6f2800 100%
+  );
+}
+.phone-wallpaper::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background: radial-gradient(
+    ellipse 49% 29% at 50% 100%,
+    #000 0%,
+    #000 65%,
+    #000e 78%,
+    transparent 108%
+  );
+  filter: blur(15px);
+}
+.phone-screen-voice .phone-wallpaper {
+  background: linear-gradient(
+    180deg,
+    #eb7a00 0%,
+    #da5300 17%,
+    #b62a00 29%,
+    #9a2100 57%,
+    #3f1700 80%,
+    #7b3300 100%
+  );
+}
+.phone-screen-voice .phone-wallpaper::after {
+  background: radial-gradient(
+    ellipse 52% 49% at 51% 79%,
+    #000 0%,
+    #000 63%,
+    #000e 77%,
+    transparent 110%
+  );
+  filter: blur(16px);
+}
+.phone-screen-chat .phone-wallpaper {
+  background: linear-gradient(
+    180deg,
+    #fc8000 0%,
+    #c53e00 12%,
+    #771600 24%,
+    #3b0d00 49%,
+    #5c1c00 82%,
+    #803900 100%
+  );
+}
+.phone-screen-chat .phone-wallpaper::after {
+  background: radial-gradient(
+    ellipse 56% 64% at 52% 68%,
+    #000 0%,
+    #000 72%,
+    #000e 83%,
+    transparent 108%
+  );
+  filter: blur(13px);
+}
+.phone-screen-utility .phone-wallpaper {
+  background: linear-gradient(
+    180deg,
+    #d85b0b,
+    #250d04 30%,
+    #070403 78%,
+    #341004
+  );
+}
+.phone-grain {
+  background-image: url("/media/grain.svg");
+  background-repeat: repeat;
+  opacity: 0.65;
+  mix-blend-mode: overlay;
+  z-index: 0;
+}
+.phone-status-bar {
+  position: absolute;
+  top: 13px;
+  left: 0;
+  right: 0;
+  height: 37px;
+  padding: 0 29px 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 5;
+  color: #fff4dc;
+}
+.phone-status-bar > span {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+.phone-status-bar > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.phone-status-bar svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.6;
+}
+.phone-status-bar svg:last-child {
+  width: 25px;
+  height: 19px;
+  fill: #fff3d9;
+  stroke-width: 1.7;
+}
+.dynamic-island {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 36px;
+  width: 122px;
+  background: #000;
+  border-radius: 24px;
+}
+.dynamic-island b {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  border: 1px solid #283042;
+  background: radial-gradient(circle at 40% 40%, #0c1835, #04060d);
+  border-radius: 50%;
+}
+.phone-main,
+.aira-view {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+}
+.aira-header {
+  position: absolute;
+  z-index: 3;
+  top: 74px;
+  left: 24px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.aira-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.aira-identity > svg {
+  width: 40px;
+  height: 40px;
+}
+.aira-identity > div {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: -0.22px;
+}
+.aira-identity span {
+  color: #ffdcaf;
+}
+.aira-identity strong {
+  color: #fff7e7;
+  font-weight: 400;
+}
+.aira-header-actions {
+  display: flex;
+  gap: 8px;
+}
+.aira-header-actions button {
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid #fff3;
+  color: #fff1d5;
+  background: #ffffff08;
+}
+.aira-header-actions button:hover {
+  background: #ffffff24;
+}
+.aira-home-intro {
+  position: absolute;
+  top: 300px;
+  left: 24px;
+  right: 8px;
+}
+.aira-home-intro h1 {
+  color: #faf5e9;
+  font-size: 46px;
+  line-height: 46px;
+  font-weight: 400;
+  letter-spacing: -1.8px;
+  transform: scaleX(1.08);
+  transform-origin: left;
+  margin: 0;
+}
+.aira-suggestions {
+  position: absolute;
+  top: 411px;
+  left: 18px;
+  right: 0;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  padding-right: 18px;
+}
+.aira-suggestions::-webkit-scrollbar {
+  display: none;
+}
+.suggestion-card {
+  flex: 0 0 154px;
+  height: 120px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, #5b0900c9, #130000de);
+  border: 0;
+  color: #eed3c5;
+  padding: 12px 13px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  scroll-snap-align: start;
+}
+.suggestion-card > svg {
+  height: 19px;
+  width: 19px;
+  color: #dc5b04;
+}
+.suggestion-card span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 15.7px;
+  letter-spacing: 0;
+  max-width: none;
+}
+.suggestion-card:hover {
+  background: linear-gradient(155deg, #7a1900ed, #220601);
+}
+.aira-home-composer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 259px;
+  border-radius: 36px 36px 0 0;
+  overflow: hidden;
+  background: linear-gradient(
+    110deg,
+    #491000d9 0%,
+    #370300c9 45%,
+    #220000db 78%,
+    #76300099
+  );
+}
+.aira-home-composer textarea {
+  position: absolute;
+  top: 23px;
+  left: 28px;
+  width: calc(100% - 55px);
+  height: 122px;
+  resize: none;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: #f9ede1;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+}
+.aira-home-composer textarea::placeholder {
+  color: #a48b80;
+  opacity: 1;
+}
+.composer-tools {
+  position: absolute;
+  bottom: 8px;
+  left: 28px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.composer-tools > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.attachment-button {
+  height: 47px;
+  width: 47px;
+  border-radius: 50%;
+  background: #ffffff17;
+  color: #cbb5a5;
+  display: grid;
+  place-items: center;
+}
+.model-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 47px;
+  padding: 0 16px;
+  border-radius: 28px;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: -0.3px;
+  color: #ddc7ba;
+  background: #ffffff17;
+}
+.orange-mic {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 50%;
+  color: #fff6df;
+  border: 1px solid #ffd29b99;
+  background: radial-gradient(
+    ellipse at 32% 20%,
+    #ffaf20 0%,
+    #ff8400 38%,
+    #e24c00 72%,
+    #a72700 100%
+  );
+  box-shadow:
+    inset 0 1px 3px #fff3,
+    0 0 12px #ff6b001a;
+}
+.orange-mic:hover {
+  filter: brightness(1.1);
+}
+.close-chat {
+  position: absolute;
+  z-index: 3;
+  top: 74px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 110px;
+  height: 40px;
+  border-radius: 30px;
+  border: 1px solid #ffecce47;
+  padding: 0 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 14px;
+  letter-spacing: -0.3px;
+  font-weight: 400;
+  color: #fff2dd;
+  background: #ffffff12;
+}
+.close-chat:hover {
+  background: #ffffff29;
+}
+.voice-orb-position {
+  position: absolute;
+  top: 208px;
+  left: 85px;
+  width: 220px;
+  height: 220px;
+}
+.aira-orb {
+  --voice-level: 0;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 13px #ff7c001c);
+  transform: scale(calc(1 + var(--voice-level) * 0.1));
+  transition: transform 0.12s ease;
+}
+.aira-orb > video,
+.aira-orb > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.aira-orb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid #f9b54690;
+  box-shadow: inset 0 0 3px #ffb42e48;
+  pointer-events: none;
+}
+.aira-orb-offline {
+  opacity: 0.8;
+}
+.aira-orb-approval {
+  filter: drop-shadow(0 0 25px #ffc04366);
+}
+.aira-orb-error {
+  filter: sepia(0.3) saturate(1.8) drop-shadow(0 0 12px #c91812);
+}
+.aira-orb-small {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  filter: none;
+}
+.aira-voice-status {
+  position: absolute;
+  top: 456px;
+  left: 24px;
+  right: 24px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: -0.18px;
+  color: #b8a092;
+  margin: 0;
+}
+.aira-transcript {
+  position: absolute;
+  top: 526px;
+  left: 44px;
+  width: 302px;
+  margin-left: 0;
+  text-align: center;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.55px;
+  font-weight: 400;
+  color: #f7f1e7;
+  margin: 0;
+}
+.aira-voice-controls {
+  position: absolute;
+  bottom: 52px;
+  left: 77px;
+  display: grid;
+  grid-template-columns: 34px 108px 34px;
+  gap: 30px;
+  align-items: center;
+}
+.voice-side-control {
+  width: 34px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: #a29787;
+  padding: 0;
+}
+.voice-side-control:hover {
+  color: #fff3da;
+}
+.voice-mic-ring {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  border: 1px solid #a776452e;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #ff770006, transparent 70%);
+}
+.voice-mic-ring .orange-mic {
+  width: 72px;
+  height: 72px;
+}
+.voice-mic-ring.is-listening {
+  animation: mic-breath 1.5s ease-in-out infinite;
+}
+@keyframes mic-breath {
+  50% {
+    box-shadow:
+      0 0 0 8px #ff880009,
+      0 0 28px #ff880018;
+    border-color: #e58b4144;
+  }
+}
+.aira-chat-messages {
+  position: absolute;
+  top: 149px;
+  left: 22px;
+  right: 22px;
+  bottom: 94px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #8c3d1455 transparent;
+  overscroll-behavior: contain;
+  padding-bottom: 16px;
+}
+.aira-message {
+  display: flex;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 18.5px;
+  letter-spacing: 0;
+  color: #f3f0e9;
+}
+.aira-message-user {
+  justify-content: flex-end;
+  padding-left: 72px;
+}
+.aira-message-assistant {
+  gap: 10px;
+  padding-right: 34px;
+}
+.aira-message-assistant > .aira-orb {
+  margin-top: 0;
+}
+.aira-bubble {
+  padding: 13px 14px;
+  border-radius: 18px;
+  min-width: 0;
+  max-width: 100%;
+}
+.aira-bubble p {
+  font: inherit;
+  line-height: 18.5px;
+  letter-spacing: 0;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.aira-message-user .aira-bubble {
+  max-width: 236px;
+  background: linear-gradient(130deg, #ffa322 0%, #ed7000 42%, #b62800 100%);
+  box-shadow: inset 0 1px 0 #ffc36a0a;
+  color: #fff8ef;
+}
+.aira-message-assistant .aira-bubble {
+  max-width: 274px;
+  background: #050505;
+}
+.reference-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: hidden;
+}
+.reference-chat > .aira-message-user:first-child {
+  margin-bottom: 16px;
+}
+.aira-working {
+  color: #9c9389;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: -0.1px;
+  margin-left: 34px;
+}
+.aira-chat-composer {
+  position: absolute;
+  left: 15px;
+  right: 22px;
+  bottom: 21px;
+  min-height: 58px;
+  border-radius: 36px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 15px 0 18px;
+  background: linear-gradient(110deg, #311000e8, #070000fa 52%, #120100e8);
+  color: #d5c7b7;
+}
+.aira-chat-composer input {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  border: 0;
+  padding: 0;
+  min-height: 44px;
+  background: none;
+  outline: none;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  color: #fff6e8;
+  box-shadow: none;
+}
+.aira-chat-composer input::placeholder {
+  color: #a2968a;
+}
+.aira-chat-composer button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 44px;
+  flex-shrink: 0;
+  padding: 0;
+  color: #fff4e6;
+}
+.aira-chat-composer button:first-child {
+  color: #b8a392;
+}
+.reference-composer > span {
+  flex: 1;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  color: #a2968a;
+}
+.reference-composer > svg:first-child {
+  color: #b8a392;
+}
+.reference-composer > svg:last-child {
+  color: #fff4e6;
+}
+.aira-turn {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 18px;
+}
+.aira-turn + .aira-turn {
+  margin-top: 20px;
+}
+.live-chat .aira-message-assistant {
+  padding-right: 0;
+}
+.live-chat .aira-message-assistant .aira-bubble {
+  width: calc(100% - 34px);
+  max-width: none;
+}
+.live-chat .latest-result {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+.aira-live-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #b9a18e;
+  font-size: 12px;
+  line-height: 18px;
+}
+.aira-live-task > div:last-child {
+  flex: 1;
+}
+.aira-live-task p {
+  font-size: 12px;
+  margin-top: 9px;
+  color: #f3d0a6;
+}
+.cancel-task {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 11px;
+  min-height: 34px;
+  font-size: 11px;
+  color: #efb183;
+}
+.aira-metrics {
+  display: block;
+  margin-top: 11px;
+  color: #bea693;
+  font-size: 10px;
+  line-height: 15px;
+}
+.chat-paused-note {
+  position: absolute;
+  bottom: 3px;
+  left: 24px;
+  right: 24px;
+  text-align: center;
+  color: #ffcf9a;
+  font-size: 9px;
+  line-height: 12px;
+}
+.aira-empty-chat {
+  text-align: center;
+  margin: 180px auto 0;
+  color: #e7c2a1;
+}
+.aira-empty-chat p {
+  font-size: 20px;
+}
+.aira-empty-chat small {
+  display: block;
+  margin-top: 10px;
+  color: #bda08b;
+  font-size: 12px;
+}
+.safety-launcher {
+  position: fixed;
+  right: 24px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #170601c4;
+  border: 1px solid #a8452855;
+  color: #e79a79;
+  display: grid;
+  place-items: center;
+  z-index: 30;
+}
+.safety-launcher:hover {
+  color: #ffe1bd;
+  background: #4b1609;
+}
+.aira-menu-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: #0007;
+  backdrop-filter: blur(15px);
+}
+.aira-menu {
+  position: absolute;
+  top: 132px;
+  left: 18px;
+  right: 18px;
+  border: 1px solid #d3915c44;
+  border-radius: 24px;
+  padding: 18px;
+  background: linear-gradient(145deg, #32170af8, #0a0503fa 70%);
+  box-shadow: 0 15px 50px #0008;
+  color: #f4dfcc;
+}
+.aira-menu-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+}
+.aira-menu-title > svg {
+  width: 32px;
+  height: 32px;
+}
+.aira-menu-title > button {
+  margin-left: auto;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: #ccab90;
+}
+.menu-connection {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 18px 0 12px;
+  padding: 13px 11px;
+  border: 1px solid #95694533;
+  border-radius: 12px;
+  background: #140903;
+  font-size: 13px;
+}
+.menu-connection > span {
+  flex: 1;
+}
+.menu-connection small {
+  display: block;
+  margin-top: 4px;
+  color: #cda989;
+  font-size: 11px;
+}
+.aira-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.aira-menu nav button {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 43px;
+  padding: 9px 11px;
+  color: #f3d8c0;
+  font-size: 14px;
+  text-align: left;
+  border-radius: 9px;
+}
+.aira-menu nav button:hover {
+  background: #b15c2029;
+}
+.aira-menu nav .menu-panic {
+  color: #ffa994;
+  border-top: 1px solid #8a4b3033;
+  margin-top: 8px;
+  padding-top: 15px;
+}
+.aira-menu > p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #c29d80;
+  font-size: 10px;
+  line-height: 15px;
+  margin-top: 17px;
+}
+.aira-utility {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #a54b2460 transparent;
+  background: linear-gradient(#170b05aa, #080504f2 260px);
+  color: var(--text);
+  padding-top: 74px;
+}
+.utility-nav {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  color: #f9e5cb;
+  font-size: 14px;
+}
+.utility-nav button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+}
+.aira-utility .page-content {
+  padding: 23px 18px 28px;
+  min-height: 0;
+}
+.aira-utility .page-heading {
+  display: block;
+  margin: 0 0 22px;
+}
+.aira-utility .page-heading h1 {
+  font-family: inherit;
+  font-size: 30px;
+  letter-spacing: -1.1px;
+  margin: 10px 0;
+  color: #f7e6d7;
+}
+.aira-utility .page-heading p {
+  font-size: 13px;
+  line-height: 19px;
+  color: #d4af91;
+}
+.aira-utility .page-heading > .button {
+  margin-top: 16px;
+}
+.aira-utility .eyebrow {
+  font-family: inherit;
+  font-size: 10px;
+  letter-spacing: 1.1px;
+  color: #e49a59;
+}
+.aira-utility .settings-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.aira-utility .panel {
+  background: #100a07;
+  border-color: #65412677;
+  color: #f4dfcf;
+}
+.aira-utility .settings-panel {
+  padding: 19px;
+}
+.aira-utility .settings-panel h3 {
+  font-size: 15px;
+  color: #f2d4b9;
+}
+.aira-utility .field-label {
+  color: #dbb99c;
+  font-size: 13px;
+}
+.aira-utility .muted,
+.aira-utility .settings-panel > .muted {
+  color: #c4a88e;
+  font-size: 12px;
+  line-height: 19px;
+}
+.aira-utility input,
+.aira-utility select {
+  background: #090503;
+  border-color: #744a3066;
+  color: #f8e7d5;
+  font-size: 14px;
+}
+.aira-utility .theme-options button {
+  border-color: #9e694266;
+  color: #dec2a6;
+}
+.aira-utility .theme-options button.selected {
+  background: #74340d;
+  border-color: #ec8e43;
+  color: #fff4e5;
+}
+.aira-utility .device-card {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+}
+.aira-utility .device-info {
+  min-width: 150px;
+}
+.aira-utility .device-info h3 {
+  color: #f8e7d5;
+  font-size: 15px;
+}
+.aira-utility .device-info > code {
+  color: #d4af91;
+  font-size: 10px;
+}
+.aira-utility .device-actions {
+  width: 100%;
+}
+.aira-utility .empty-device {
+  padding: 28px 18px;
+}
+.aira-utility .empty-device h2 {
+  font-size: 23px;
+  color: #f7e4d2;
+}
+.aira-utility .empty-device p {
+  font-size: 13px;
+  color: #d1ad8e;
+}
+.aira-utility .empty-device-rings {
+  width: 120px;
+  height: 120px;
+  border-color: #945125;
+  color: #ed9b5c;
+  background: radial-gradient(ellipse, #ff73001f, transparent);
+  box-shadow:
+    0 0 0 13px #f7800006,
+    0 0 0 14px #ff7b0015;
+}
+.aira-utility .device-guide {
+  background: #140a05;
+  border-color: #69402577;
+  padding: 20px;
+}
+.aira-utility .guide-title {
+  color: #f8c18c;
+}
+.aira-utility .guide-steps {
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+.aira-utility .guide-steps p {
+  font-size: 12px;
+  color: #ccb095;
+}
+.aira-utility .guide-steps > div > span,
+.aira-utility .guide-steps code {
+  color: #f7aa6d;
+}
+.aira-utility .history-toolbar {
+  flex-direction: column;
+  align-items: stretch;
+}
+.aira-utility .segmented {
+  background: #100804;
+  border-color: #6d432c;
+}
+.aira-utility .segmented button {
+  color: #d5b79d;
+  font-size: 12px;
+}
+.aira-utility .segmented button.selected {
+  background: #74340d;
+  color: #ffefdb;
+}
+.aira-utility .search-field {
+  background: #100804;
+  border-color: #6d432c;
+}
+.aira-utility .history-entry-head {
+  padding: 14px;
+  gap: 9px;
+}
+.aira-utility .history-entry-head strong {
+  color: #f9e5d2;
+  font-size: 13px;
+}
+.aira-utility .history-entry-head small {
+  color: #c8a68a;
+  font-size: 10px;
+}
+.aira-utility .history-detail {
+  padding: 0 16px 18px;
+}
+.aira-utility .history-detail > p {
+  color: #efceae;
+  font-size: 13px;
+}
+.aira-utility .empty-state {
+  padding: 65px 10px;
+  color: #d9a77c;
+}
+.aira-utility .empty-state h3 {
+  color: #edceb4;
+  font-size: 16px;
+}
+.aira-utility .empty-state p {
+  color: #c2a18a;
+  font-size: 12px;
+}
+.aira-utility .audit-row {
+  padding: 15px;
+}
+.aira-utility .audit-row > div {
+  flex-wrap: wrap;
+  color: #f5c59c;
+}
+.aira-utility .audit-row time {
+  font-size: 10px;
+  color: #c8a98f;
+}
+.aira-utility .audit-row pre {
+  color: #f1c9a7;
+  font-size: 11px;
+}
+.aira-utility .info-box {
+  background: #251105;
+  border-color: #91542455;
+  color: #eec29d;
+}
+.aira-utility .privacy-item {
+  gap: 9px;
+}
+.aira-utility .privacy-item strong {
+  font-size: 13px;
+}
+.aira-utility .privacy-item small {
+  font-size: 11px;
+  color: #d2ac8e;
+}
+.aira-utility .toggle-row small {
+  color: #d2ac8e;
+}
+.aira-utility .outlined-icon {
+  display: none;
+}
+.aira-utility .settings-skeleton {
+  padding: 20px;
+  grid-template-columns: 1fr;
+}
+.aira-utility .button.primary,
+.button.primary {
+  color: #fff7e9;
+  background: linear-gradient(130deg, #d96008, #a93300);
+  border-color: #ef965866;
+  box-shadow: none;
+}
+.aira-utility .button.outline,
+.aira-utility .button.ghost {
+  background: #1d0f08;
+  border-color: #7f4e3177;
+  color: #efceb0;
+}
+.aira-utility .tag {
+  color: #f4c8a2;
+  background: #51260d;
+  border-color: #9c5a27;
+}
+.aira-utility .root-row,
+.aira-utility .memory-row {
+  color: #e7b789;
+  border-color: #5f3b25;
+  font-size: 11px;
+}
+.aira-utility .empty-inline {
+  color: #c4a48a;
+}
+.aira-utility .device-status {
+  color: #d3ae90;
+}
+.aira-utility .default-tag {
+  color: #ffbb7e;
+  border-color: #a66735;
+}
+.aira-utility .revoke-confirm {
+  background: #2b1009;
+  border-color: #a5573766;
+}
+.aira-utility .revoke-confirm small {
+  color: #e9b79c;
+}
+.result-cards {
+  gap: 10px;
+  margin-top: 13px;
+}
+.result-cards .file-results,
+.result-cards .link-results {
+  border-color: #6e44293d;
+}
+.result-cards .file-row,
+.result-cards .link-results a {
+  background: #160c06;
+  border-color: #59382255;
+  color: #f3d9c2;
+}
+.result-cards .file-row strong,
+.result-cards .link-results strong {
+  font-size: 12px;
+  line-height: 16px;
+}
+.result-cards .file-row small,
+.result-cards .link-results small {
+  font-size: 10px;
+  line-height: 14px;
+  color: #c7a68a;
+}
+.result-cards .file-row {
+  padding: 10px;
+  gap: 9px;
+}
+.result-cards .file-icon {
+  padding: 7px;
+  color: #f5b17a;
+  background: #45230b;
+}
+.result-cards .document-card {
+  background: #170c06;
+  border-color: #7c4b2a66;
+  padding: 12px;
+}
+.result-cards .document-card > strong {
+  font-size: 12px;
+  color: #f6d0af;
+}
+.result-cards .document-card p {
+  font-size: 12px;
+  color: #dfc0a5;
+}
+.result-cards .page-tag {
+  color: #f8bb8b;
+  background: #48240b;
+  border-color: #925626;
+}
+.result-cards .status-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.result-cards .status-grid > div {
+  padding: 10px;
+  background: #1a0d06;
+  border-color: #6b3d21;
+}
+.result-cards .status-grid dt {
+  color: #c29e81;
+  font-size: 10px;
+}
+.result-cards .status-grid dd {
+  color: #fad6b2;
+  font-size: 12px;
+}
+.result-cards .music-card {
+  background: linear-gradient(130deg, #5c280a, #210b03);
+  border-color: #99501f;
+  padding: 12px;
+}
+.result-cards .music-card strong {
+  font-size: 12px;
+}
+.result-cards .music-card small {
+  color: #f7ad76;
+}
+.result-cards .album-art {
+  background: linear-gradient(130deg, #ed9438, #9e3505);
+}
+.result-cards .media-buttons button {
+  width: 35px;
+  height: 35px;
+  min-height: 35px;
+  min-width: 35px;
+  background: #572607;
+  border-color: #a96b37;
+}
+.modal-backdrop {
+  background: #050100c7;
+  backdrop-filter: blur(15px);
+}
+.pairing-modal,
+.approval-sheet,
+.panic-modal {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at top, #63260466, transparent 62%), #130a05;
+  border-color: #9c633b77;
+  color: #f9e5d0;
+}
+.pairing-modal .eyebrow,
+.approval-sheet .eyebrow {
+  font-family: inherit;
+  color: #f2aa6c;
+}
+.pairing-modal > p,
+.pairing-modal .muted {
+  color: #d9b99c;
+}
+.pairing-modal input {
+  background: #0b0502;
+  border-color: #8c5e3a66;
+  color: #f9e3cd;
+}
+.pairing-modal .field-label {
+  color: #edc5a2;
+}
+.pairing-modal .code-input {
+  color: #ffc390;
+}
+.pairing-modal .code-input::placeholder {
+  color: #b38e6f;
+}
+.pairing-modal .terminal-hint {
+  background: #0d0602;
+  border-color: #82513255;
+  color: #edb681;
+}
+.pairing-modal .terminal-hint code {
+  color: #fad0a6;
+}
+.pairing-modal .connection-note {
+  color: #cda88a;
+}
+.pairing-modal .pair-radar,
+.pairing-modal .pair-device {
+  color: #ffc086;
+  border-color: #b8672d;
+  background: radial-gradient(ellipse, #75350d, transparent);
+  box-shadow:
+    0 0 0 10px #e4750008,
+    0 0 0 11px #f8a55422;
+}
+.pairing-modal .pair-radar > div:first-child {
+  border-color: #ffae6566;
+}
+.pairing-modal .pair-radar > div:nth-child(2) {
+  background: conic-gradient(transparent 65%, #ff8d2e33);
+}
+.pairing-modal .sas-code > span {
+  color: #ffce9d;
+  border-color: #c77b38;
+  background: #4e230a;
+}
+.pairing-modal .pair-security {
+  border-color: #6d452c77;
+  color: #d9ae89;
+}
+.pairing-modal .pair-device-name strong {
+  color: #ffe4c6;
+}
+.pairing-modal .button.ghost,
+.panic-modal .button.ghost,
+.approval-sheet .button.ghost {
+  color: #ecc4a2;
+  border-color: #7c4d2d66;
+}
+.pairing-modal .button.small {
+  background: #57250b;
+  color: #ffddb6;
+  border-color: #a76630;
+}
+.approval-sheet {
+  border-color: #b9863e;
+}
+.approval-sheet > p,
+.approval-sheet .approval-meta {
+  color: #dec8a9;
+}
+.panic-modal > p {
+  color: #e2b29b;
+}
+.panic-modal .panic-symbol {
+  color: #ffb79b;
+  border-color: #b76645;
+  background: #56200c;
+}
+.icon-button:hover {
+  background: #78401633;
+  color: #ffc898;
+}
+.toast {
+  left: 50%;
+  max-width: min(90vw, 480px);
+  background: #291207ee;
+  border-color: #c6814b77;
+  color: #ffe0c1;
+  font-size: 13px;
+  font-family: inherit;
+  z-index: 200;
+}
+.toast button {
+  color: #eab27f;
+}
+.reference-preview {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 400px;
+  overflow: hidden;
+}
+.reference-stage {
+  position: absolute;
+  width: 1800px;
+  height: 1350px;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+}
+.reference-composition {
+  position: absolute;
+  inset: 0;
+}
+.reference-phone {
+  position: absolute;
+  width: 402px;
+  height: 856px;
+  transform-origin: top left;
+}
+.reference-all .reference-phone {
+  top: 180px;
+  transform: scale(1.16);
+}
+.reference-all .reference-home-phone {
+  left: 120px;
+}
+.reference-all .reference-voice-phone {
+  left: 666px;
+}
+.reference-all .reference-chat-phone {
+  left: 1212px;
+}
+.reference-composition:not(.reference-all) .reference-phone {
+  top: 65px;
+  left: 614px;
+  transform: scale(1.425);
+}
+.reference-all .aira-home-composer {
+  height: 292px;
+}
+.reference-all .composer-tools {
+  bottom: 35px;
+}
+.reference-all .aira-chat-composer {
+  bottom: 21px;
+}
+.reference-all .aira-transcript {
+  color: #f4eee5;
+}
+.reference-toolbar {
+  position: absolute;
+  z-index: 20;
+  top: 16px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  color: #c2a389;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.reference-toolbar:hover,
+.reference-toolbar:focus-within {
+  opacity: 1;
+}
+.reference-toolbar > div {
+  display: flex;
+  gap: 4px;
+  margin: auto;
+}
+.reference-toolbar button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #9b623d44;
+  border-radius: 16px;
+  min-height: 30px;
+  padding: 5px 11px;
+  color: #dab597;
+  background: #140a06b3;
+  font-size: 11px;
+}
+.reference-toolbar button.selected {
+  background: #6b2d0c;
+  color: #fff0da;
+  border-color: #a16135;
+}
+.reference-disclaimer {
+  position: absolute;
+  bottom: 13px;
+  left: 20px;
+  right: 20px;
+  font-size: 11px;
+  line-height: 15px;
+  text-align: center;
+  color: #e5b49b;
+}
+/* Keep the reference palette stable; the optional light theme affects utility screens. */
+[data-theme="light"] .aira-app {
+  background: linear-gradient(
+    180deg,
+    #000 0%,
+    #000 34%,
+    #0d0100 57%,
+    #390400 77%,
+    #d61d00 100%
+  );
+}
+[data-theme="light"] .aira-home-intro h1 {
+  color: #faf5e9;
+}
+[data-theme="light"] .aira-utility {
+  background: linear-gradient(#6d2a0dcc, #f8eee6 170px);
+}
+[data-theme="light"] .aira-utility .panel {
+  background: #fff8f2;
+  border-color: #d7b69c;
+  color: #2b170b;
+}
+[data-theme="light"] .aira-utility .page-heading h1 {
+  color: #3c1d0b;
+}
+[data-theme="light"] .aira-utility .page-heading p,
+[data-theme="light"] .aira-utility .eyebrow,
+[data-theme="light"] .aira-utility .muted,
+[data-theme="light"] .aira-utility .field-label,
+[data-theme="light"] .aira-utility .settings-panel > .muted {
+  color: #75513b;
+}
+[data-theme="light"] .aira-utility input,
+[data-theme="light"] .aira-utility select {
+  color: #351b0a;
+  background: #faeee3;
+  border-color: #d0ad90;
+}
+[data-theme="light"] .aira-utility .settings-panel h3,
+[data-theme="light"] .aira-utility .empty-device h2,
+[data-theme="light"] .aira-utility .device-info h3 {
+  color: #3a1b09;
+}
+[data-theme="light"] .aira-utility .button.ghost,
+[data-theme="light"] .aira-utility .button.outline {
+  background: #f7e7d9;
+  color: #663717;
+  border-color: #c4946d;
+}
+[data-theme="light"] .aira-utility .privacy-item small,
+[data-theme="light"] .aira-utility .toggle-row small,
+[data-theme="light"] .aira-utility .empty-inline,
+[data-theme="light"] .aira-utility .empty-device p,
+[data-theme="light"] .aira-utility .device-status,
+[data-theme="light"] .aira-utility .device-info > code {
+  color: #75513b;
+}
+[data-theme="light"] .aira-utility .theme-options button {
+  color: #663717;
+  border-color: #d0ad90;
+}
+[data-theme="light"] .aira-utility .theme-options button.selected {
+  color: #592702;
+  background: #f4d3b4;
+  border-color: #a76a36;
+}
+[data-theme="light"] .aira-utility .device-guide,
+[data-theme="light"] .aira-utility .info-box {
+  background: #f4dfce;
+  border-color: #d0ad90;
+}
+[data-theme="light"] .aira-utility .guide-title,
+[data-theme="light"] .aira-utility .guide-steps > div > span,
+[data-theme="light"] .aira-utility .guide-steps p,
+[data-theme="light"] .aira-utility .guide-steps code,
+[data-theme="light"] .aira-utility .info-box {
+  color: #663717;
+}
+[data-theme="light"] .aira-utility .empty-state h3,
+[data-theme="light"] .aira-utility .empty-state p {
+  color: #75513b;
+}
+[data-theme="light"] .aira-utility .history-entry-head strong,
+[data-theme="light"] .aira-utility .history-detail > p,
+[data-theme="light"] .aira-utility .audit-row pre {
+  color: #3c1d0b;
+}
+[data-theme="light"] .aira-utility .history-entry-head small,
+[data-theme="light"] .aira-utility .audit-row time {
+  color: #75513b;
+}
+[data-theme="light"] .aira-utility .segmented,
+[data-theme="light"] .aira-utility .search-field {
+  background: #f8e7d8;
+  border-color: #c4946d;
+}
+[data-theme="light"] .aira-utility .segmented button {
+  color: #663717;
+}
+[data-theme="light"] .aira-utility .segmented button.selected {
+  color: #fff1df;
+  background: #783b12;
+}
+[data-theme="light"] .aira-utility .root-row,
+[data-theme="light"] .aira-utility .memory-row {
+  color: #663717;
+  border-color: #d0ad90;
+}
+[data-theme="light"] .pairing-modal,
+[data-theme="light"] .approval-sheet,
+[data-theme="light"] .panic-modal {
+  background:
+    radial-gradient(ellipse at top, #63260466, transparent 62%), #130a05;
+  color: #f9e5d0;
+}
+[data-theme="light"]
+  .pairing-modal
+  :is(.field-label, .eyebrow, .connection-note, .pair-security),
+[data-theme="light"] .approval-sheet .eyebrow {
+  color: #efc8a3;
+}
+[data-theme="light"] .pairing-modal .terminal-hint,
+[data-theme="light"] .pairing-modal .sas-code > span {
+  background: #4e230a;
+}
+[data-theme="light"] .pairing-modal .terminal-hint code,
+[data-theme="light"] .pairing-modal .sas-code > span,
+[data-theme="light"] .pairing-modal .code-input,
+[data-theme="light"] .pairing-modal .pair-device-name strong {
+  color: #ffce9d;
+}
+[data-theme="light"] .pairing-modal .button.ghost,
+[data-theme="light"] .panic-modal .button.ghost,
+[data-theme="light"] .approval-sheet .button.ghost {
+  background: transparent;
+  color: #f5d2ae;
+}
+[data-theme="light"] .approval-sheet > p,
+[data-theme="light"] .approval-sheet .approval-meta {
+  color: #dec8a9;
+}
+@media (max-width: 600px) {
+  .aira-app,
+  .live-stage {
+    min-height: 100svh;
+  }
+  .live-canvas {
+    left: 0;
+    top: 0;
+    position: relative;
+    transform: none !important;
+    width: 100%;
+    height: 100svh;
+  }
+  .live-canvas .phone-frame {
+    width: 100%;
+    height: 100svh;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .live-canvas .phone-display {
+    width: 100%;
+    height: 100svh;
+    border-radius: 0;
+  }
+  .live-canvas .phone-status-bar {
+    display: none;
+  }
+  .live-canvas .aira-header {
+    top: max(28px, env(safe-area-inset-top));
+  }
+  .live-canvas .aira-home-intro {
+    top: 35.55%;
+  }
+  .live-canvas .aira-suggestions {
+    top: 48.7%;
+  }
+  .live-canvas .aira-home-composer {
+    height: 30.7%;
+    min-height: 245px;
+  }
+  .live-canvas .composer-tools {
+    bottom: max(20px, env(safe-area-inset-bottom));
+  }
+  .live-canvas .close-chat {
+    top: max(28px, env(safe-area-inset-top));
+  }
+  .live-canvas .voice-orb-position {
+    top: 24.6%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .live-canvas .aira-voice-status {
+    top: 54%;
+  }
+  .live-canvas .aira-transcript {
+    top: 62.3%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .live-canvas .aira-voice-controls {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: max(50px, calc(env(safe-area-inset-bottom) + 20px));
+  }
+  .live-canvas .aira-chat-messages {
+    top: 125px;
+    bottom: 100px;
+  }
+  .live-canvas .aira-chat-composer {
+    bottom: max(21px, env(safe-area-inset-bottom));
+  }
+  .live-canvas .aira-utility {
+    padding-top: max(28px, env(safe-area-inset-top));
+  }
+  .safety-launcher {
+    right: 14px;
+    top: 5px;
+    bottom: auto;
+    height: 25px;
+    width: 25px;
+    background: #541d0870;
+    border-color: #d58b4b66;
+  }
+  .safety-launcher svg {
+    width: 13px;
+    height: 13px;
+  }
+  .aira-menu {
+    top: 90px;
+  }
+  .toast {
+    bottom: 95px;
+    font-size: 12px;
+  }
+  .reference-toolbar {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .reference-toolbar > div {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    margin: 0;
+  }
+  .reference-toolbar > span {
+    font-size: 11px;
+  }
+  .reference-toolbar button {
+    font-size: 10px;
+    padding: 5px 8px;
+  }
+  .reference-disclaimer {
+    font-size: 10px;
+  }
+}
+@media (max-width: 370px) {
+  .aira-home-intro h1 {
+    font-size: 40px;
+    line-height: 41px;
+    letter-spacing: -2.4px;
+  }
+  .aira-home-intro {
+    left: 21px;
+  }
+  .aira-header {
+    left: 20px;
+    right: 16px;
+  }
+  .aira-header-actions {
+    gap: 6px;
+  }
+  .aira-header-actions button {
+    width: 35px;
+    height: 35px;
+  }
+  .aira-identity > svg {
+    height: 35px;
+    width: 35px;
+  }
+  .aira-identity > div {
+    font-size: 12px;
+  }
+  .aira-transcript {
+    width: 280px;
+    font-size: 22px;
+    line-height: 26px;
+  }
+  .aira-menu {
+    top: 85px;
+    padding: 15px;
+  }
+  .aira-menu nav button {
+    min-height: 39px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aira-orb,
+  .reference-toolbar {
+    transition: none;
+  }
+  .voice-mic-ring.is-listening {
+    animation: none;
+  }
+}
+
+/* Live text keeps strong contrast while the reference preview preserves the source treatment. */
+.live-canvas .aira-identity {
+  padding: 4px 8px 4px 4px;
+  margin: -4px -8px -4px -4px;
+  border-radius: 26px;
+  background: #401700b8;
+}
+.live-chat .aira-message-user .aira-bubble {
+  background: linear-gradient(130deg, #a84000, #7d1e00);
+}
+textarea:focus-visible {
+  outline: 2px solid #ffbf75;
+  outline-offset: 6px;
+}
+
+@media (max-width: 600px) and (max-height: 700px) {
+  .live-canvas .aira-home-intro {
+    top: 30%;
+  }
+  .live-canvas .aira-home-intro h1 {
+    font-size: 38px;
+    line-height: 40px;
+    letter-spacing: -1.8px;
+  }
+  .live-canvas .aira-suggestions {
+    top: 46.4%;
+  }
+  .live-canvas .suggestion-card {
+    height: 100px;
+  }
+  .live-canvas .aira-home-composer {
+    min-height: 175px;
+    height: 32%;
+  }
+  .live-canvas .aira-home-composer textarea {
+    top: 18px;
+    height: 70px;
+  }
+  .live-canvas .voice-orb-position {
+    top: 17.5%;
+    width: 180px;
+    height: 180px;
+  }
+  .live-canvas .aira-voice-status {
+    top: 51%;
+  }
+  .live-canvas .aira-transcript {
+    top: 57%;
+    font-size: 20px;
+    line-height: 24px;
+    max-height: 96px;
+    overflow-y: auto;
+  }
+  .live-canvas .aira-voice-controls {
+    bottom: 20px;
+    grid-template-columns: 34px 96px 34px;
+  }
+  .live-canvas .voice-mic-ring {
+    width: 96px;
+    height: 96px;
+  }
+  .live-canvas .voice-mic-ring .orange-mic {
+    width: 64px;
+    height: 64px;
+  }
+  .live-canvas .aira-menu {
+    top: 75px;
+    max-height: calc(100% - 95px);
+    overflow-y: auto;
+  }
+}

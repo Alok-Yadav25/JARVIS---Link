@@ -1,0 +1,40 @@
+{"text": "system status", "tool": "system_status", "args": {}, "language": "en"}
+{"text": "Battery?", "tool": "system_status", "args": {}, "language": "en"}
+{"text": "how much battery is left", "tool": "system_status", "args": {}, "language": "en"}
+{"text": "laptop status", "tool": "system_status", "args": {}, "language": "en"}
+{"text": "lock my laptop", "tool": "lock_screen", "args": {}, "language": "en"}
+{"text": "Lock the screen.", "tool": "lock_screen", "args": {}, "language": "en"}
+{"text": "lock screen", "tool": "lock_screen", "args": {}, "language": "en"}
+{"text": "show recent files", "tool": "recent_files", "args": {}, "language": "en"}
+{"text": "latest files", "tool": "recent_files", "args": {}, "language": "en"}
+{"text": "show my recent files", "tool": "recent_files", "args": {}, "language": "en"}
+{"text": "take a screenshot", "tool": "screenshot", "args": {}, "language": "en"}
+{"text": "capture screen", "tool": "screenshot", "args": {}, "language": "en"}
+{"text": "screen capture", "tool": "screenshot", "args": {}, "language": "en"}
+{"text": "pause music", "tool": "media_control", "args": {"action": "play_pause"}, "language": "en"}
+{"text": "resume music", "tool": "media_control", "args": {"action": "play_pause"}, "language": "en"}
+{"text": "mute audio", "tool": "media_control", "args": {"action": "mute"}, "language": "en"}
+{"text": "next song", "tool": "media_control", "args": {"action": "next"}, "language": "en"}
+{"text": "previous track", "tool": "media_control", "args": {"action": "previous"}, "language": "en"}
+{"text": "turn up the volume", "tool": "media_control", "args": {"action": "volume_up"}, "language": "en"}
+{"text": "decrease volume", "tool": "media_control", "args": {"action": "volume_down"}, "language": "en"}
+{"text": "set volume to 40 percent", "tool": "set_volume", "args": {"level": 40}, "language": "en"}
+{"text": "volume 0%", "tool": "set_volume", "args": {"level": 0}, "language": "en"}
+{"text": "set brightness to 75", "tool": "set_brightness", "args": {"level": 75}, "language": "en"}
+{"text": "find files physics", "tool": "search_files", "args": {"query": "physics"}, "language": "en"}
+{"text": "search file resume", "tool": "search_files", "args": {"query": "resume"}, "language": "en"}
+{"text": "play focus music", "tool": "play_music", "args": {"query": "focus music"}, "language": "en"}
+{"text": "web search python documentation", "tool": "search_web", "args": {"query": "python documentation"}, "language": "en"}
+{"text": "copy hello world", "tool": "clipboard_write", "args": {"text": "hello world"}, "language": "en"}
+{"text": "open app calculator", "tool": "open_app", "args": {"name": "calculator"}, "language": "en"}
+{"text": "read clipboard", "tool": "clipboard_read", "args": {}, "language": "en"}
+{"text": "show memory", "tool": "list_memory", "args": {}, "language": "en"}
+{"text": "shutdown", "tool": "power", "args": {"action": "shutdown"}, "language": "en"}
+{"text": "restart laptop", "tool": "power", "args": {"action": "restart"}, "language": "en"}
+{"text": "find my PDF and summarize page two", "tool": null, "args": {}, "language": "en"}
+{"text": "open the second one", "tool": null, "args": {}, "language": "en"}
+{"text": "delete the temp folder", "tool": null, "args": {}, "language": "en"}
+{"text": "run a shell command", "tool": null, "args": {}, "language": "en"}
+{"text": "lock laptop and play music", "tool": null, "args": {}, "language": "en"}
+{"text": "what time is it", "tool": null, "args": {}, "language": "en"}
+{"text": "tell me a joke", "tool": null, "args": {}, "language": "en"}

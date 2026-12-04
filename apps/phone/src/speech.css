@@ -1,0 +1,117 @@
+.auto-speak-toggle,
+.reply-audio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  flex-shrink: 0;
+  background: transparent;
+  color: inherit;
+}
+.auto-speak-toggle[aria-pressed="true"] {
+  background: #ed781415;
+}
+.auto-speak-toggle svg,
+.reply-audio-button svg {
+  color: #ffb17b;
+  flex-shrink: 0;
+}
+.reply-audio-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0.7rem 0;
+}
+.reply-audio-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+  min-height: 24px;
+}
+.reply-audio-status i {
+  height: 10px;
+  width: 3px;
+  border-radius: 2px;
+  background: #ffb17b;
+  animation: reply-speaking 0.9s ease-in-out infinite alternate;
+}
+.reply-audio-status i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.reply-audio-status i:nth-child(3) {
+  animation-delay: 0.4s;
+  margin-right: 0.4rem;
+}
+.reply-audio-error {
+  flex-basis: 100%;
+  font-size: 0.875rem !important;
+  line-height: 1.65 !important;
+  color: var(--muted);
+  margin: 0.2rem 0;
+}
+.cloud-topline .auto-speak-toggle {
+  margin-left: auto;
+}
+.laptop-speech-toggle {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  z-index: 3;
+}
+.live-chat .reply-audio-button {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  min-height: 40px;
+  padding: 0.5rem 0.7rem;
+}
+.live-chat .reply-audio-error {
+  max-width: 100%;
+  font-family: var(--font-body);
+}
+[data-theme="light"] .reply-audio-button svg,
+[data-theme="light"] .auto-speak-toggle svg {
+  color: #974211;
+}
+@keyframes reply-speaking {
+  to {
+    height: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .cloud-topline {
+    gap: 0.6rem;
+  }
+  .cloud-topline > span {
+    flex: 1 1 100%;
+  }
+  .cloud-topline .auto-speak-toggle {
+    margin-left: 0;
+  }
+  .laptop-speech-toggle {
+    right: 16px;
+    top: 18px;
+  }
+  .laptop-speech-toggle .auto-speak-toggle {
+    font-size: 0.875rem;
+    min-height: 38px;
+    padding: 0.4rem 0.6rem;
+  }
+  .reply-audio-controls {
+    gap: 0.6rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reply-audio-status i {
+    animation: none;
+    height: 12px;
+  }
+}

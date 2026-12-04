@@ -1,0 +1,126 @@
+{
+  "removed_assets": [
+    {
+      "path": "docs/demo/demo.gif",
+      "bytes": 481448
+    },
+    {
+      "path": "docs/demo/local-walkthrough.webm",
+      "bytes": 7909922
+    },
+    {
+      "path": "tests/demo/record.spec.ts",
+      "bytes": 4426
+    },
+    {
+      "path": "docs/screenshots/responsive-laptop-chat.png",
+      "bytes": 465622
+    },
+    {
+      "path": "docs/screenshots/responsive-small-phone-chat.png",
+      "bytes": 108842
+    },
+    {
+      "path": "docs/screenshots/responsive-landscape-phone-voice.png",
+      "bytes": 255206
+    },
+    {
+      "path": "docs/screenshots/responsive-small-laptop-voice.png",
+      "bytes": 403659
+    },
+    {
+      "path": "docs/screenshots/responsive-small-landscape-phone.png",
+      "bytes": 178096
+    },
+    {
+      "path": "docs/screenshots/responsive-laptop-voice.png",
+      "bytes": 637421
+    },
+    {
+      "path": "docs/screenshots/responsive-phone-voice.png",
+      "bytes": 267172
+    },
+    {
+      "path": "docs/screenshots/responsive-small-laptop.png",
+      "bytes": 487219
+    },
+    {
+      "path": "docs/screenshots/responsive-landscape-phone.png",
+      "bytes": 281243
+    },
+    {
+      "path": "docs/screenshots/responsive-small-laptop-chat.png",
+      "bytes": 295639
+    },
+    {
+      "path": "docs/screenshots/responsive-phone-chat.png",
+      "bytes": 163187
+    },
+    {
+      "path": "docs/screenshots/responsive-tablet-chat.png",
+      "bytes": 344351
+    },
+    {
+      "path": "docs/screenshots/responsive-small-phone.png",
+      "bytes": 191224
+    },
+    {
+      "path": "docs/screenshots/responsive-tablet-voice.png",
+      "bytes": 527798
+    },
+    {
+      "path": "docs/screenshots/responsive-landscape-phone-chat.png",
+      "bytes": 176073
+    },
+    {
+      "path": "docs/screenshots/responsive-small-landscape-phone-chat.png",
+      "bytes": 108040
+    },
+    {
+      "path": "docs/screenshots/responsive-small-phone-voice.png",
+      "bytes": 156413
+    },
+    {
+      "path": "docs/screenshots/responsive-small-landscape-phone-voice.png",
+      "bytes": 158128
+    }
+  ],
+  "unused_css_rules_removed": 469,
+  "styles_bytes_before": 72610,
+  "styles_bytes_after_pruning": 33794,
+  "removed_dependency": "@fontsource/space-grotesk",
+  "retired_archives": [
+    {
+      "name": "jarvis-link-source-v0.1.0.zip",
+      "bytes": 9210763,
+      "destination": "macOS Trash (recoverable)"
+    },
+    {
+      "name": "jarvis-link-source-v0.1.1.zip",
+      "bytes": 9236379,
+      "destination": "macOS Trash (recoverable)"
+    },
+    {
+      "name": "jarvis-link-source-before-responsive.zip",
+      "bytes": 17787660,
+      "destination": "macOS Trash (recoverable)"
+    }
+  ],
+  "removed_generated_paths": [
+    ".pytest_cache",
+    ".ruff_cache",
+    "test-results",
+    ".DS_Store",
+    "tests/unit/__pycache__",
+    "tests/security/__pycache__",
+    "tests/integration/__pycache__",
+    "agent/jarvis/__pycache__",
+    "agent/jarvis/tools/__pycache__",
+    "docs/.DS_Store",
+    "apps/__pycache__",
+    "apps/phone/tsconfig.tsbuildinfo",
+    "apps/relay/__pycache__",
+    "apps/relay/app/__pycache__"
+  ],
+  "removed_temporary_inspection_dependency": "av (PyAV; video inspection only)"
+}

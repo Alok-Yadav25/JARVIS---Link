@@ -1,0 +1,278 @@
+/* One centered conversation column at every live viewport size. */
+.live-canvas .aira-view-home {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.live-canvas .assistant-home-content {
+  width: min(820px, calc(100% - 64px));
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 116px 0 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 24px;
+}
+.live-canvas .assistant-home-content .assistant-mode-link {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+}
+.live-canvas .assistant-home-content .assistant-mode-link button {
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1px solid #f4ba8538;
+  border-radius: 999px;
+  background: #281005d9;
+  color: #ffe3cc;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  outline: none;
+}
+.live-canvas .assistant-home-content .assistant-mode-link button:focus-visible {
+  outline: 2px solid #ffe3cc;
+  outline-offset: 4px;
+}
+.live-canvas .assistant-home-content .aira-home-intro {
+  position: static;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+.live-canvas .assistant-home-content .aira-home-intro h1 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.1vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+  transform: none;
+  margin: 0;
+}
+.live-canvas .assistant-home-content .aira-home-composer {
+  position: static;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 22px;
+  border-radius: 28px;
+  border: 1px solid #f4b57445;
+  box-shadow:
+    0 18px 70px #35090026,
+    inset 0 1px 0 #ffcb8824;
+}
+.live-canvas .assistant-home-content .aira-home-composer textarea {
+  position: static;
+  inset: auto;
+  width: 100%;
+  height: 78px;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  margin: 0;
+  resize: none;
+  font-size: 1rem;
+  line-height: 1.65;
+  transform: none;
+}
+.live-canvas .assistant-home-content .composer-tools {
+  position: static;
+  inset: auto;
+  transform: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+}
+.live-canvas .assistant-home-content .attachment-button,
+.live-canvas .assistant-home-content .orange-mic {
+  width: 48px;
+  height: 48px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.live-canvas .assistant-home-content .model-selector {
+  height: 44px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 0.875rem;
+  gap: 10px;
+}
+.live-canvas .assistant-home-content .aira-suggestions {
+  position: static;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  overflow: visible;
+}
+.live-canvas .assistant-home-content .suggestion-card {
+  width: 100%;
+  height: 82px;
+  min-height: 0;
+  min-width: 0;
+  flex-basis: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  text-align: left;
+}
+.live-canvas .assistant-home-content .suggestion-card > svg {
+  position: static;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.live-canvas .assistant-home-content .suggestion-card span {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  position: static;
+}
+.live-canvas .aira-utility .cloud-page {
+  max-width: 860px !important;
+  margin-inline: auto;
+}
+@media (max-width: 600px) {
+  .live-canvas .assistant-home-content {
+    width: calc(100% - 32px);
+    padding: 92px 0 36px;
+    gap: 18px;
+  }
+  .live-canvas .assistant-home-content .aira-home-intro h1 {
+    font-size: clamp(30px, 8.5vw, 40px);
+    line-height: 1.12;
+  }
+  .live-canvas .assistant-home-content .assistant-mode-link {
+    gap: 8px;
+  }
+  .live-canvas .assistant-home-content .assistant-mode-link button {
+    min-height: 36px;
+    padding: 7px 12px;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer {
+    padding: 17px;
+    border-radius: 24px;
+    gap: 12px;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer textarea {
+    height: 68px;
+  }
+  .live-canvas .assistant-home-content .aira-suggestions {
+    gap: 8px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card {
+    height: 90px;
+    padding: 12px 9px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 6px;
+    border-radius: 16px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card span {
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+}
+@media (max-height: 650px) and (min-width: 601px) {
+  .live-canvas .assistant-home-content {
+    max-width: 740px;
+    padding: 90px 0 28px;
+    gap: 14px;
+  }
+  .live-canvas .assistant-home-content .aira-home-intro h1 {
+    font-size: 36px;
+  }
+  .live-canvas .assistant-home-content .aira-home-intro br {
+    display: none;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer {
+    padding: 18px;
+    gap: 12px;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer textarea {
+    height: 54px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card {
+    height: 62px;
+    padding: 12px;
+  }
+}
+@media (max-height: 500px) {
+  .live-canvas .assistant-home-content {
+    width: min(740px, calc(100% - 48px));
+    padding: 64px 0 18px;
+    gap: 8px;
+    justify-content: center;
+  }
+  .live-canvas .assistant-home-content .assistant-mode-link button {
+    min-height: 30px;
+    padding: 5px 12px;
+  }
+  .live-canvas .assistant-home-content .aira-home-intro h1 {
+    font-size: 26px;
+    line-height: 1.15;
+  }
+  .live-canvas .assistant-home-content .aira-home-intro br {
+    display: none;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer {
+    padding: 12px 16px;
+    gap: 8px;
+    border-radius: 20px;
+  }
+  .live-canvas .assistant-home-content .aira-home-composer textarea {
+    height: 34px;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .live-canvas .assistant-home-content .attachment-button,
+  .live-canvas .assistant-home-content .orange-mic {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+  }
+  .live-canvas .assistant-home-content .model-selector {
+    height: 40px;
+    min-height: 40px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card {
+    height: 44px;
+    padding: 6px 10px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    border-radius: 12px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card > svg {
+    width: 16px;
+    height: 16px;
+  }
+  .live-canvas .assistant-home-content .suggestion-card span {
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+}

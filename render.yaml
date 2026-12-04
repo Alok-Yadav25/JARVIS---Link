@@ -1,0 +1,20 @@
+# Configuration only. No deployment occurs when building this repository.
+services:
+  - type: web
+    name: jarvis-link
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: PUBLIC_SITE_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: CLOUD_DATABASE_URL
+        sync: false
+      - key: CLOUD_VAULT_KEY
+        sync: false
+      - key: MAX_CONNECTIONS
+        value: '200'

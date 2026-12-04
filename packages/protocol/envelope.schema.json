@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JARVIS Link v1 encrypted envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["v", "id", "from", "to", "sid", "seq", "ts", "nonce", "ct", "sig"],
+  "properties": {
+    "v": {"const": 1},
+    "id": {"type": "string", "format": "uuid"},
+    "from": {"type": "string", "pattern": "^(ph|lp)_[a-z2-7]{10}$"},
+    "to": {"type": "string", "pattern": "^(ph|lp)_[a-z2-7]{10}$"},
+    "sid": {"type": "string", "format": "uuid"},
+    "seq": {"type": "integer", "minimum": 1},
+    "ts": {"type": "integer"},
+    "nonce": {"type": "string", "description": "Base64 of exactly 12 random bytes"},
+    "ct": {"type": "string", "description": "Base64 of AES-GCM ciphertext and appended 16-byte tag"},
+    "sig": {"type": "string", "description": "Base64 of 64-byte P1363 r||s signature"}
+  }
+}

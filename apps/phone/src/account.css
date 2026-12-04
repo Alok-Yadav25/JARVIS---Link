@@ -1,0 +1,187 @@
+.account-page {
+  max-width: 760px !important;
+  margin-inline: auto;
+}
+.account-page .cloud-account {
+  padding: clamp(20px, 4vw, 32px);
+}
+.account-progress {
+  padding: 0;
+  margin: 0 0 24px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.account-progress li {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  font-size: 1rem;
+  min-width: 0;
+}
+.account-progress li > svg {
+  color: var(--muted);
+}
+.account-progress li.complete > svg {
+  color: #ffb17b;
+}
+.account-progress small {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.account-next {
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+.account-next h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+.account-next p {
+  line-height: 1.75;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.account-next > div {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.auth-password-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.auth-password-input input {
+  padding-right: 50px;
+}
+.auth-password-input button {
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  bottom: 3px;
+  width: 44px;
+  display: grid;
+  place-items: center;
+}
+.auth-field-error {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #ffb69e;
+}
+.cloud-form input[aria-invalid="true"] {
+  border-color: #e48868;
+}
+.site-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 16px 8px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}
+.site-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffd2b3;
+  text-underline-offset: 4px;
+}
+.site-credit a:hover {
+  text-decoration: underline;
+}
+.site-credit .credit-divider {
+  margin-inline: 8px;
+}
+.assistant-home-content .site-credit {
+  padding: 0;
+  margin-top: 0;
+  color: #ffe4cd;
+}
+.landing-footer {
+  flex-wrap: wrap;
+}
+.landing-footer .site-credit {
+  padding: 0;
+}
+.aira-utility > .site-credit {
+  margin: 0 auto 24px;
+  width: calc(100% - 32px);
+}
+.pair-advanced,
+.pair-link-entry {
+  margin: 16px 0;
+  text-align: left;
+  border: 1px solid var(--border);
+  padding: 12px;
+  border-radius: 12px;
+}
+.pair-advanced summary,
+.pair-link-entry summary {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  cursor: pointer;
+  min-height: 32px;
+}
+.pair-advanced[open] summary,
+.pair-link-entry[open] summary {
+  margin-bottom: 8px;
+}
+[data-theme="light"] .auth-field-error {
+  color: #963719;
+}
+[data-theme="light"] .site-credit a {
+  color: #8e3d12;
+}
+[data-theme="light"] .account-progress li.complete > svg {
+  color: #954414;
+}
+@media (max-width: 600px) {
+  .account-progress {
+    gap: 8px;
+  }
+  .account-progress li {
+    padding: 12px 9px;
+    font-size: 0.875rem;
+  }
+  .account-progress small {
+    font-size: 0.8125rem;
+  }
+  .account-next {
+    padding: 18px;
+  }
+  .account-next > div {
+    flex-direction: column;
+  }
+  .account-next .button {
+    width: 100%;
+  }
+  .site-credit {
+    padding: 12px 8px;
+  }
+  .live-canvas .assistant-home-content {
+    gap: 14px;
+  }
+  .site-credit .credit-divider {
+    margin-inline: 4px;
+  }
+}
+@media (max-height: 500px) {
+  .live-canvas .assistant-home-content {
+    gap: 7px;
+  }
+  .assistant-home-content .site-credit {
+    font-size: 0.8125rem;
+  }
+}

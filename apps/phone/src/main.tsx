@@ -1,0 +1,15 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./styles.css";
+import "./redesign.css";
+import "./responsive.css";
+import "./modern.css";
+import "./landing.css";
+import "./help.css";
+import "./cloud.css";
+import "./workspace.css";
+import "./speech.css";
+import "./centered-home.css";
+import "./account.css";
+ReactDOM.createRoot(document.getElementById("root")!).render(<App />);

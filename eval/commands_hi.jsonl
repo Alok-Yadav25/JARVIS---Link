@@ -1,0 +1,40 @@
+{"text": "बैटरी कितनी है", "tool": "system_status", "args": {}, "language": "hi"}
+{"text": "बैटरी बताओ", "tool": "system_status", "args": {}, "language": "hi"}
+{"text": "सिस्टम स्टेटस", "tool": "system_status", "args": {}, "language": "hi"}
+{"text": "लैपटॉप की स्थिति", "tool": "system_status", "args": {}, "language": "hi"}
+{"text": "लैपटॉप लॉक करो", "tool": "lock_screen", "args": {}, "language": "hi"}
+{"text": "स्क्रीन लॉक करो", "tool": "lock_screen", "args": {}, "language": "hi"}
+{"text": "लैपटॉप लॉक करो।", "tool": "lock_screen", "args": {}, "language": "hi"}
+{"text": "हाल की फाइलें दिखाओ", "tool": "recent_files", "args": {}, "language": "hi"}
+{"text": "नई फाइलें दिखाओ", "tool": "recent_files", "args": {}, "language": "hi"}
+{"text": "स्क्रीनशॉट लो", "tool": "screenshot", "args": {}, "language": "hi"}
+{"text": "स्क्रीन की फोटो लो", "tool": "screenshot", "args": {}, "language": "hi"}
+{"text": "गाना रोको", "tool": "media_control", "args": {"action": "play_pause"}, "language": "hi"}
+{"text": "संगीत रोक दो", "tool": "media_control", "args": {"action": "play_pause"}, "language": "hi"}
+{"text": "आवाज़ बंद करो", "tool": "media_control", "args": {"action": "mute"}, "language": "hi"}
+{"text": "म्यूट करो", "tool": "media_control", "args": {"action": "mute"}, "language": "hi"}
+{"text": "अगला गाना", "tool": "media_control", "args": {"action": "next"}, "language": "hi"}
+{"text": "अगला गाना चलाओ", "tool": "media_control", "args": {"action": "next"}, "language": "hi"}
+{"text": "पिछला गाना", "tool": "media_control", "args": {"action": "previous"}, "language": "hi"}
+{"text": "आवाज़ बढ़ाओ", "tool": "media_control", "args": {"action": "volume_up"}, "language": "hi"}
+{"text": "वॉल्यूम बढ़ाओ", "tool": "media_control", "args": {"action": "volume_up"}, "language": "hi"}
+{"text": "आवाज़ कम करो", "tool": "media_control", "args": {"action": "volume_down"}, "language": "hi"}
+{"text": "वॉल्यूम कम करो", "tool": "media_control", "args": {"action": "volume_down"}, "language": "hi"}
+{"text": "वॉल्यूम 40 प्रतिशत", "tool": "set_volume", "args": {"level": 40}, "language": "hi"}
+{"text": "वॉल्यूम 80", "tool": "set_volume", "args": {"level": 80}, "language": "hi"}
+{"text": "ब्राइटनेस 50", "tool": "set_brightness", "args": {"level": 50}, "language": "hi"}
+{"text": "फाइल खोजो गणित", "tool": "search_files", "args": {"query": "गणित"}, "language": "hi"}
+{"text": "फाइल खोजो नोट्स", "tool": "search_files", "args": {"query": "नोट्स"}, "language": "hi"}
+{"text": "गाना चलाओ संगीत", "tool": "play_music", "args": {"query": "संगीत"}, "language": "hi"}
+{"text": "वेब पर खोजो विज्ञान", "tool": "search_web", "args": {"query": "विज्ञान"}, "language": "hi"}
+{"text": "कॉपी करो नमस्ते", "tool": "clipboard_write", "args": {"text": "नमस्ते"}, "language": "hi"}
+{"text": "ऐप खोलो कैलकुलेटर", "tool": "open_app", "args": {"name": "कैलकुलेटर"}, "language": "hi"}
+{"text": "क्लिपबोर्ड पढ़ो", "tool": "clipboard_read", "args": {}, "language": "hi"}
+{"text": "यादें दिखाओ", "tool": "list_memory", "args": {}, "language": "hi"}
+{"text": "लैपटॉप बंद करो", "tool": "power", "args": {"action": "shutdown"}, "language": "hi"}
+{"text": "लैपटॉप रीस्टार्ट करो", "tool": "power", "args": {"action": "restart"}, "language": "hi"}
+{"text": "पीडीएफ का सारांश बताओ", "tool": null, "args": {}, "language": "hi"}
+{"text": "दूसरी फाइल खोलो", "tool": null, "args": {}, "language": "hi"}
+{"text": "शेल कमांड चलाओ", "tool": null, "args": {}, "language": "hi"}
+{"text": "पहले गाना चलाओ फिर फाइल खोलो", "tool": null, "args": {}, "language": "hi"}
+{"text": "एक कहानी सुनाओ", "tool": null, "args": {}, "language": "hi"}

@@ -1,0 +1,352 @@
+{
+  "date": "2026-11-27",
+  "platform": "macOS ARM64",
+  "python": "3.12.0",
+  "python_tests": {
+    "passed": 116,
+    "warnings": [
+      "Starlette TestClient httpx deprecation notice (test dependency; no test failures)"
+    ]
+  },
+  "browser_tests": {
+    "passed": 99,
+    "browser": "Chromium",
+    "includes": [
+      "generated laptop QR image decode, website invite, encrypted pairing, command, deny, panic and revoke",
+      "twenty-one automated WCAG A/AA scans including deployed-use Help in both themes on phone and desktop",
+      "late-result approval binding",
+      "failed pairing retry",
+      "relay selection on reconnect",
+      "session-bound queued sends",
+      "wall-clock approval expiry",
+      "final/error/interim speech handling with mocked microphone",
+      "malformed-card recovery",
+      "WebCrypto/Python interoperability",
+      "three-screen video reference reconstruction and mobile layout",
+      "reference timeline isolation from live commands",
+      "reduced-motion orb pause",
+      "eight responsive viewport checks across phone/tablet/laptop/desktop",
+      "draft and orb playback continuity during resize",
+      "truthful Groq provider configuration and draft-only task ideas",
+      "landing navigation and draft-only interactive command ideas",
+      "hero rotation, pointer motion and reduced-motion pause",
+      "history filtering, expansion, export and live update continuity",
+      "expired QR rejection, address-bar scrubbing and laptop identity pinning",
+      "deployed-use guide excludes local development instructions",
+      "Help navigation, FAQ search and useful guide actions",
+      "landing navigation fit after adding Help",
+      "website account creation, validated BYOK setup and HttpOnly session continuity without a laptop",
+      "cloud research response links, transient cloud history and sign-out cleanup",
+      "cloud onboarding/settings accessibility in both themes on phone and desktop",
+      "real paired-agent file listing and approved text read without Groq",
+      "real encrypted laptop AI setup acknowledgement after website key save with mocked provider",
+      "secret-free setup profile download and native import without terminal API key prompt",
+      "offline workspace and console accessibility in both themes on phone and desktop",
+      "malformed/direct shell command rejection and AI token rollback after failed confirmation",
+      "automatic cloud and laptop text-plus-speech replies with long-answer segmentation",
+      "mute, stop, manual replay, selected voice/speed, Hindi selection and microphone interruption",
+      "blocked audio text fallback, stale callback cancellation and post-sign-out speech isolation",
+      "spoken reply controls accessible in both themes on a phone viewport",
+      "email signup, confirmation, session persistence, case-insensitive sign-in and localhost alias compatibility",
+      "blocked-cookie diagnosis, field validation, missing-backend HTML detection and stale auth refresh protection",
+      "manual pairing automatic relay connection, pasted QR identity/expiry, rear-camera preference",
+      "account setup accessibility in both themes on phone/desktop and GitHub author footer",
+      "password-manager autofill without React input events submits actual browser credentials",
+      "malformed account JSON produces an actionable retry message",
+      "synchronous microphone startup failure is caught without an uncaught page error",
+      "quoted console paths and repeated internal spaces are preserved literally",
+      "temporary account refresh outage retains signed-in view and recovers through retry"
+    ],
+    "run_notes": "All 99 Chromium tests passed in one full run after the whole-site follow-up fixes. Four new regression tests failed before the corresponding fixes and passed afterward; a fifth covers transient account refresh recovery and the GitHub icon."
+  },
+  "local_demo": {
+    "removed": true,
+    "reason": "obsolete initial dashboard recording removed during cleanup; integration remains tested"
+  },
+  "production_build": "passed",
+  "typescript": "passed",
+  "python_lint_and_format": "passed",
+  "initial_js_gzip_bytes": 120097,
+  "eval": "eval/results.json",
+  "deployment": "not performed",
+  "unverified": [
+    "Windows hardware and native executable",
+    "real phone microphone / camera / installability",
+    "live Groq API calls",
+    "two physical networks",
+    "independent security audit",
+    "hosted PostgreSQL integration",
+    "Docker image build/run (Docker unavailable on host)",
+    "physical speaker quality and device-specific speech synthesis restrictions"
+  ],
+  "version": "0.1.1",
+  "dependency_audit": "dependency-audit.json",
+  "frontend_format": "passed",
+  "redesign": {
+    "date": "2026-11-26",
+    "reference": "user-supplied voice assistant.mp4",
+    "notes": "docs/DESIGN_REDESIGN.md",
+    "animation_recording": "docs/demo/redesigned-reference.webm",
+    "recording_duration_seconds": 13.04,
+    "pixel_identical_verified": false,
+    "short_phone": {
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "home_cards_and_composer_overlap": false,
+      "voice_text_and_controls_overlap": false
+    },
+    "backend_changes": false,
+    "deployment": "not performed"
+  },
+  "responsive": {
+    "viewport_sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        568,
+        320
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1024,
+        600
+      ],
+      [
+        1366,
+        768
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "live_layout": "Centered single-column assistant: navigation shortcuts, heading, composer and suggestions; cloud chat constrained to a centered reading width.",
+    "reference_preview": "original measured phone composition preserved",
+    "checks": [
+      "no horizontal overflow",
+      "input and voice controls fit",
+      "no prompt/composer overlap",
+      "settings and chat usable",
+      "draft and orb playback preserved on resize",
+      "heading, suggestions and composer centered on the viewport",
+      "heading above composer, suggestions below composer at all eight tested sizes"
+    ],
+    "physical_devices_tested": false,
+    "deployment": "not performed"
+  },
+  "groq": {
+    "configured_locally_during_development": false,
+    "live_api_tested": false,
+    "tool_count": 40,
+    "added_tools": [
+      "calculate",
+      "convert_units",
+      "list_folder",
+      "file_info",
+      "create_folder",
+      "analyze_csv",
+      "text_statistics"
+    ],
+    "model_docs": "https://console.groq.com/docs/models",
+    "setup": "Website Settings \u2192 AI connection \u2192 Validate & save key; optional Connect laptop AI",
+    "mocked_multi_step_test": "passed",
+    "targeted_followup_tests_passed": 16
+  },
+  "typography": {
+    "headings": "Manrope Variable",
+    "body": "Inter Variable",
+    "self_hosted": true,
+    "reference_preview": "original system typography preserved"
+  },
+  "cleanup": "cleanup.json",
+  "landing": {
+    "route": "/",
+    "assistant_route": "/?app=1",
+    "history_route": "/?app=1&page=history",
+    "recording": "docs/demo/landing-tour.webm",
+    "recording_test": "passed",
+    "includes": [
+      "animated orb",
+      "pointer-responsive hero",
+      "rotating command ideas",
+      "interactive setup tabs",
+      "scroll reveals",
+      "reduced motion"
+    ],
+    "cloud_assistant_route": "/?app=1&page=cloud"
+  },
+  "pairing_qr": {
+    "version": 2,
+    "site_and_pairing_in_one_qr": true,
+    "browser_qr_page": true,
+    "physical_phone_camera_verified": false,
+    "generated_image_decode_and_browser_pairing": "passed",
+    "code_lifetime_seconds": 120,
+    "bilateral_approval": "required",
+    "config_fields": [
+      "site_url",
+      "phone_relay_url"
+    ],
+    "guide": "docs/PAIRING.md",
+    "easy_setup": [
+      "automatic relay connection for manual code",
+      "QR scan or paste invitation",
+      "advanced connection settings collapsed",
+      "rear camera preferred"
+    ]
+  },
+  "history_page": {
+    "session_storage": "in memory only",
+    "persistent_audit": "laptop SQLite",
+    "features": [
+      "search",
+      "outcome filters",
+      "date groups",
+      "expand results",
+      "JSON export",
+      "live updates"
+    ],
+    "cloud_history": "separate in-memory cloud conversation; cleared on reload/sign-out"
+  },
+  "help": {
+    "route": "/?app=1&page=help",
+    "entry_points": [
+      "assistant menu \u2192 Help",
+      "landing navigation \u2192 Help",
+      "landing footer \u2192 How to use"
+    ],
+    "audience": "users of the deployed website and its installed laptop agent",
+    "local_development_instructions": false,
+    "topics": [
+      "phone pairing",
+      "voice and text commands",
+      "approvals and emergency stop",
+      "history and privacy",
+      "Groq and settings",
+      "searchable troubleshooting",
+      "spoken and text replies, playback controls and device voice availability"
+    ],
+    "physical_phone_validation": false
+  },
+  "cloud": {
+    "guide": "docs/DEPLOY.md",
+    "accounts": "username/password; no email recovery",
+    "database": "PostgreSQL private jarvis_private schema for hosting; SQLite loopback development only",
+    "vault": "AES-256-GCM, authenticated per account, root key server-only",
+    "sessions": "7-day opaque hashed tokens in HttpOnly/SameSite Strict cookies; Secure on HTTPS",
+    "laptop_ai": "30-day revocable hashed tokens, encrypted device-channel delivery, native site_url pinning",
+    "key_setup_verified": "models API through mocked HTTP transport",
+    "live_api_verified": false,
+    "deployed": false,
+    "rate_limits": "per account 15/minute and 250/rolling 24h, in memory single worker"
+  },
+  "workspace": {
+    "route": "/?app=1&page=workspace",
+    "guide": "docs/LAPTOP_WORKSPACE.md",
+    "basic_file_access_requires_groq": false,
+    "console": "fixed built-in commands; no arbitrary shell",
+    "setup_profile": "public website and relay URLs only; native review and allowed-folder choice required",
+    "native_setup": "jarvis setup --profile jarvis-laptop-setup.json",
+    "auto_pair_after_import": true,
+    "ai_setup_confirmation": "matching request ID, selected device and encrypted session; rollback on failure",
+    "agent_installation": "one-time local installation still required; no signed installer created",
+    "live_file_read_verified": "disposable real laptop agent through encrypted browser channel",
+    "live_groq_verified": false
+  },
+  "speech": {
+    "automatic_replies": "cloud and laptop; preference defaults on",
+    "text_preserved": true,
+    "engine": "browser/device SpeechSynthesis, no added Groq TTS API calls",
+    "controls": [
+      "Voice on/off",
+      "Read aloud",
+      "Stop reading",
+      "voice selection",
+      "speed",
+      "voice preview"
+    ],
+    "long_replies": "bounded segments instead of legacy 600-character preview",
+    "languages": "uses available device voices; Hindi text prefers Hindi unless an explicit voice is selected",
+    "interruptions": [
+      "new request",
+      "microphone",
+      "navigation",
+      "background tab",
+      "sign-out/account change",
+      "panic"
+    ],
+    "fallback": "blocked/unsupported audio notice plus full text and manual replay",
+    "automated_tests": "9 mocked browser speech checks, included in passing 82-test full run",
+    "physical_audio_quality_verified": false
+  },
+  "centered_home": {
+    "guide": "User-requested Gemini-style central alignment with existing orange theme",
+    "desktop_content_max_width_px": 820,
+    "cloud_content_max_width_px": 860,
+    "screenshots": [
+      "docs/screenshots/responsive-desktop.png",
+      "docs/screenshots/responsive-phone.png"
+    ],
+    "targeted_browser_checks_passed": 29,
+    "preview": "local only; no deployment"
+  },
+  "accounts": {
+    "route": "/?app=1&page=account",
+    "identity": "email address or existing username; normalized case-insensitively",
+    "password": "12\u2013128 characters; browser confirmation and show/hide control",
+    "examples": "illustrative only, no shared example account seeded",
+    "session_verification": "POST auth followed by GET account to verify HttpOnly cookie",
+    "origin_policy": "exact deployed origin; localhost/127.0.0.1 aliases only at same development scheme/port",
+    "preview_smoke_test": {
+      "addresses": [
+        "127.0.0.1:5173",
+        "localhost:5173"
+      ],
+      "signup_cookie_logout_login": "passed against actual running preview",
+      "temporary_accounts": "deleted after verification",
+      "existing_accounts": "preserved"
+    },
+    "email_verification_and_recovery": false,
+    "review": "docs/ACCOUNT_AND_PHONE_REVIEW.md"
+  },
+  "attribution": {
+    "text": "Made by Alok Yadav",
+    "url": "https://github.com/Alok-Yadav25",
+    "locations": [
+      "landing footer",
+      "home footer",
+      "utility page footer"
+    ],
+    "icon": "GitHub SVG from lucide-react",
+    "screenshots": [
+      "docs/screenshots/account-review-desktop.png",
+      "docs/screenshots/account-review-phone.png"
+    ]
+  },
+  "whole_site_followup": {
+    "date": "2026-11-27",
+    "regressions_added": 5,
+    "reproduced_failing_before_fix": 4,
+    "backend_changed": false,
+    "python_result": "116 passing tests from the previous full backend run; unchanged in this frontend follow-up",
+    "service_worker_cache": "jarvis-shell-v12",
+    "physical_devices_and_live_groq_verified": false,
+    "deployment": "not performed"
+  }
+}

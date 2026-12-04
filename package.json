@@ -1,0 +1,19 @@
+{
+  "name": "jarvis-link-workspace",
+  "private": true,
+  "workspaces": [
+    "apps/phone"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/phone",
+    "build": "npm run build -w apps/phone",
+    "test:e2e": "playwright test",
+    "typecheck": "npm run typecheck -w apps/phone",
+    "demo": "playwright test --config playwright.demo.config.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.56.0",
+    "prettier": "^3.10.1"
+  }
+}

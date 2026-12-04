@@ -1,0 +1,40 @@
+{"text": "battery kitni hai", "tool": "system_status", "args": {}, "language": "hinglish"}
+{"text": "battery batao", "tool": "system_status", "args": {}, "language": "hinglish"}
+{"text": "system ka status", "tool": "system_status", "args": {}, "language": "hinglish"}
+{"text": "laptop ka status", "tool": "system_status", "args": {}, "language": "hinglish"}
+{"text": "laptop lock karo", "tool": "lock_screen", "args": {}, "language": "hinglish"}
+{"text": "screen lock karo", "tool": "lock_screen", "args": {}, "language": "hinglish"}
+{"text": "LAPTOP LOCK KARO!", "tool": "lock_screen", "args": {}, "language": "hinglish"}
+{"text": "recent files dikhao", "tool": "recent_files", "args": {}, "language": "hinglish"}
+{"text": "nayi files dikhao", "tool": "recent_files", "args": {}, "language": "hinglish"}
+{"text": "screenshot lo", "tool": "screenshot", "args": {}, "language": "hinglish"}
+{"text": "screen ka screenshot lo", "tool": "screenshot", "args": {}, "language": "hinglish"}
+{"text": "music pause karo", "tool": "media_control", "args": {"action": "play_pause"}, "language": "hinglish"}
+{"text": "gaana roko", "tool": "media_control", "args": {"action": "play_pause"}, "language": "hinglish"}
+{"text": "mute karo", "tool": "media_control", "args": {"action": "mute"}, "language": "hinglish"}
+{"text": "awaaz band karo", "tool": "media_control", "args": {"action": "mute"}, "language": "hinglish"}
+{"text": "agla gaana", "tool": "media_control", "args": {"action": "next"}, "language": "hinglish"}
+{"text": "next song chalao", "tool": "media_control", "args": {"action": "next"}, "language": "hinglish"}
+{"text": "pichla gaana", "tool": "media_control", "args": {"action": "previous"}, "language": "hinglish"}
+{"text": "volume badhao", "tool": "media_control", "args": {"action": "volume_up"}, "language": "hinglish"}
+{"text": "awaaz badhao", "tool": "media_control", "args": {"action": "volume_up"}, "language": "hinglish"}
+{"text": "volume kam karo", "tool": "media_control", "args": {"action": "volume_down"}, "language": "hinglish"}
+{"text": "awaaz kam karo", "tool": "media_control", "args": {"action": "volume_down"}, "language": "hinglish"}
+{"text": "volume set karo 50", "tool": "set_volume", "args": {"level": 50}, "language": "hinglish"}
+{"text": "volume set karo 25%", "tool": "set_volume", "args": {"level": 25}, "language": "hinglish"}
+{"text": "brightness 60", "tool": "set_brightness", "args": {"level": 60}, "language": "hinglish"}
+{"text": "file dhundo notes", "tool": "search_files", "args": {"query": "notes"}, "language": "hinglish"}
+{"text": "files dhundo dsa", "tool": "search_files", "args": {"query": "dsa"}, "language": "hinglish"}
+{"text": "chalao lo-fi", "tool": "play_music", "args": {"query": "lo-fi"}, "language": "hinglish"}
+{"text": "web par dhundo python", "tool": "search_web", "args": {"query": "python"}, "language": "hinglish"}
+{"text": "clipboard mein copy karo hello", "tool": "clipboard_write", "args": {"text": "hello"}, "language": "hinglish"}
+{"text": "app kholo calculator", "tool": "open_app", "args": {"name": "calculator"}, "language": "hinglish"}
+{"text": "clipboard padho", "tool": "clipboard_read", "args": {}, "language": "hinglish"}
+{"text": "memory dikhao", "tool": "list_memory", "args": {}, "language": "hinglish"}
+{"text": "laptop band karo", "tool": "power", "args": {"action": "shutdown"}, "language": "hinglish"}
+{"text": "laptop restart karo", "tool": "power", "args": {"action": "restart"}, "language": "hinglish"}
+{"text": "meri pdf ka summary banao", "tool": null, "args": {}, "language": "hinglish"}
+{"text": "dusri file kholo", "tool": null, "args": {}, "language": "hinglish"}
+{"text": "shell command chalao", "tool": null, "args": {}, "language": "hinglish"}
+{"text": "pehle notes kholo phir music chalao", "tool": null, "args": {}, "language": "hinglish"}
+{"text": "mujhe ek joke sunao", "tool": null, "args": {}, "language": "hinglish"}

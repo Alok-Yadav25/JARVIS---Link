@@ -1,0 +1,42 @@
+{
+  "scope": "Synthetic text-only deterministic routing; no speech, live tools or LLM evaluation.",
+  "metrics": [
+    {
+      "language": "en",
+      "count": 40,
+      "intent_accuracy": 1.0,
+      "schema_validity": 1.0,
+      "routed": 33,
+      "p50_ms": 0.0025205,
+      "p95_ms": 0.069458,
+      "tool_success": null,
+      "end_to_end_latency": null,
+      "groq_calls": 0
+    },
+    {
+      "language": "hi",
+      "count": 40,
+      "intent_accuracy": 1.0,
+      "schema_validity": 1.0,
+      "routed": 35,
+      "p50_ms": 0.0030415,
+      "p95_ms": 0.00475,
+      "tool_success": null,
+      "end_to_end_latency": null,
+      "groq_calls": 0
+    },
+    {
+      "language": "hinglish",
+      "count": 40,
+      "intent_accuracy": 1.0,
+      "schema_validity": 1.0,
+      "routed": 35,
+      "p50_ms": 0.001333,
+      "p95_ms": 0.003625,
+      "tool_success": null,
+      "end_to_end_latency": null,
+      "groq_calls": 0
+    }
+  ],
+  "failures": []
+}

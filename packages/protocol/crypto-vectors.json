@@ -1,0 +1,11 @@
+{
+  "warning": "PUBLIC TEST KEYS ONLY. Never use scalars 1/2 for real identities.",
+  "phone_scalar": 1,
+  "laptop_scalar": 2,
+  "phone_pub": "BGsX0fLhLEJH+Lzm5WOkQPJ3A32BLeszoPShOUXYmMKWT+NC4v4af5uO5+tKfA+eFivOM1drMV7Oy7ZAaDe/UfU=",
+  "laptop_pub": "BHzyexiNA09+ilI4AwS1GsPAiWnid/IbNaYLSPxHZpl4B3dVENuO0EApPZrGn3Qw27p9reY86YIpngS3nSJ4c9E=",
+  "phone_id": "ph_ngf6uy64is",
+  "laptop_id": "lp_vhzqb22zmd",
+  "code": "ABC234",
+  "sas": "8290"
+}

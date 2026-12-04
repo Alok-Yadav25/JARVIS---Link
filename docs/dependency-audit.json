@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-26",
+  "scope": "Installed Python base/web/dev graph and npm lock graph; optional desktop packages are not installed on this host.",
+  "before": [
+    {
+      "package": "pillow",
+      "previous_version": "12.3.0",
+      "reported_advisories": 42,
+      "fix_versions": [
+        "13.0.0"
+      ]
+    },
+    {
+      "package": "pip",
+      "previous_version": "23.2.1",
+      "reported_advisories": 14,
+      "fix_versions": [
+        "23.3",
+        "25.3",
+        "26.0",
+        "26.1",
+        "26.1.2",
+        "26.2",
+        "26.2.0"
+      ]
+    }
+  ],
+  "after": {
+    "python_known_advisories": 0,
+    "python_packages_scanned": 75,
+    "npm_known_advisories": 0
+  },
+  "notes": [
+    "Counts include overlapping advisory identifiers; they do not establish exploitability in this application.",
+    "pip upgraded in the workspace; bootstrap and CI instructions now upgrade pip before installing dependencies.",
+    "No scanners can certify that software has no vulnerabilities.",
+    "Typography follow-up: npm audit rerun after replacing the font dependency; zero advisories. Python runtime requirements were unchanged; the temporary PyAV inspection package was removed."
+  ],
+  "sources": [
+    "https://github.com/pypa/pip-audit",
+    "https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html",
+    "https://pip.pypa.io/en/stable/news/"
+  ]
+}

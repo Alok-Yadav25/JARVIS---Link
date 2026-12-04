@@ -1,0 +1,20 @@
+name: My Laptop
+relay_url: ws://127.0.0.1:8000/ws
+site_url: http://127.0.0.1:5173 # Set your reachable HTTPS website for phone QR links
+phone_relay_url: null # Set WSS URL if phone uses a different endpoint from laptop
+allowed_roots: [] # jarvis init populates Documents, Desktop, Downloads
+models:
+  router: openai/gpt-oss-20b
+  planner: openai/gpt-oss-120b
+  fallback: openai/gpt-oss-20b
+  whisper: whisper-large-v3-turbo
+  vision: qwen/qwen3.8-27b
+models_docs_checked: '2026-11-26'
+max_steps: 6
+max_completion_tokens: 3072 # 512–8192, for useful writing and summaries
+task_timeout: 90
+daily_budget: 250
+commands_per_minute: 30
+trust_expiry_days: 0
+apps: {} # locally approved application name -> absolute executable path
+plugins: [] # optional local code from ~/.jarvis-link/plugins; review before enabling
