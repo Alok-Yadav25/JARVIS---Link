@@ -1,3 +1,5 @@
+![Uploading Screenshot 2026-12-04 at 9.59.14 PM.png…]()
+<img width="443" height="806" alt="Screenshot 2026-12-04 at 9 58 47 PM" src="https://github.com/user-attachments/assets/d5be6c3e-25f1-4fbf-91ea-b314db29b162" />
 # JARVIS Link
 
 **Your voice. Your laptop. Your rules.**
